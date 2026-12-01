@@ -87,6 +87,25 @@ def _fetch_cisa_kev(feed: dict, since: datetime) -> list[dict]:
     return items
 
 
+YOUTUBE_PER_CHANNEL = 3  # channels like DEF CON / NVIDIA bulk-upload
+
+
+def _fetch_youtube(feed: dict, since: datetime) -> list[dict]:
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={feed['channel_id']}"
+    parsed = feedparser.parse(http.get(url))
+    items = []
+    for entry in parsed.entries:
+        published = _entry_time(entry)
+        link = entry.get("link", "")
+        if not published or published < since or "/shorts/" in link:  # the feed links Shorts as /shorts/<id>
+            continue
+        item = _make_item(feed, entry.get("title", link), link, published, _strip_html(entry.get("summary", "")))
+        item.update(kind="video", video_id=entry.get("yt_videoid"))
+        items.append(item)
+    items.sort(key=lambda i: i["published"], reverse=True)
+    return items[:YOUTUBE_PER_CHANNEL]
+
+
 NEWSROOM_MAX_LINKS = 12
 
 
@@ -116,7 +135,7 @@ def _fetch_newsroom(feed: dict, since: datetime, seen: set[str]) -> list[dict]:
     return items
 
 
-FETCHERS = {"rss": _fetch_rss, "cisa_kev": _fetch_cisa_kev, "newsroom": _fetch_newsroom}
+FETCHERS = {"rss": _fetch_rss, "cisa_kev": _fetch_cisa_kev, "newsroom": _fetch_newsroom, "youtube": _fetch_youtube}
 
 
 def fetch_all(feeds: list[dict], hours: int = 36, seen: set[str] | None = None) -> list[dict]:

@@ -92,9 +92,6 @@ feeds:
   - name: The Information
     url: https://www.theinformation.com/feed
     category: ai
-  - name: Fireship
-    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA
-    category: ai
   - name: CoreWeave
     url: https://www.coreweave.com/newsroom
     category: ai
@@ -107,4 +104,83 @@ feeds:
     link_pattern: 'href="(/newsroom/[a-z0-9-]+)"'
   - name: Lambda
     url: https://lambda.ai/blog/rss.xml
+    category: ai
+
+  # --- YouTube (type: youtube; newest 3 non-Shorts videos per channel per collect, summarized from transcripts) ---
+  # Not found on YouTube (2026-12-01): Lambda, Nebius. Unit 42's channel has no videos.
+  - name: John Hammond (YouTube)
+    type: youtube
+    channel_id: UCVeW9qkBjo3zosnqUbG7CFw
+    category: security
+  - name: LiveOverflow (YouTube)
+    type: youtube
+    channel_id: UClcE-kVhqyiHCcjYwcpfj9w
+    category: security
+  - name: SANS Institute (YouTube)
+    type: youtube
+    channel_id: UC2uPNhGken-ogEpJDi4ly6w
+    category: security
+  - name: Black Hat (YouTube)
+    type: youtube
+    channel_id: UCJ6q9Ie29ajGqKApbLqfBOg
+    category: security
+  - name: DEF CON (YouTube)
+    type: youtube
+    channel_id: UC6Om9kAkl32dWlDSNlDS9Iw
+    category: security
+  - name: Risky Business (YouTube)
+    type: youtube
+    channel_id: UC--l47izlIudno1FN_Eb2Zw
+    category: security
+  - name: Palo Alto Networks (YouTube)
+    type: youtube
+    channel_id: UC2UPStk47kvhBn8P7Q5BaAg
+    category: security
+  - name: AI Explained (YouTube)
+    type: youtube
+    channel_id: UCNJ1Ymd5yFuUPtn21xtRbbw
+    category: ai
+  - name: Two Minute Papers (YouTube)
+    type: youtube
+    channel_id: UCbfYPyITQ-7l4upoX8nvctg
+    category: ai
+  - name: Matthew Berman (YouTube)
+    type: youtube
+    channel_id: UCawZsQWqfGSbCI5yjkdVkTA
+    category: ai
+  - name: Wes Roth (YouTube)
+    type: youtube
+    channel_id: UCqcbQf6yw5KzRoDDcZ_wBSw
+    category: ai
+  - name: Latent Space (YouTube)
+    type: youtube
+    channel_id: UCxBcwypKK-W3GHd_RZ9FZrQ
+    category: ai
+  - name: Anthropic (YouTube)
+    type: youtube
+    channel_id: UCrDwWp7EBBv4NwvScIpBDOA
+    category: ai
+  - name: OpenAI (YouTube)
+    type: youtube
+    channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
+    category: ai
+  - name: Google DeepMind (YouTube)
+    type: youtube
+    channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A
+    category: ai
+  - name: NVIDIA (YouTube)
+    type: youtube
+    channel_id: UCHuiy8bXnmK5nisYHUd1J5g
+    category: ai
+  - name: CoreWeave (YouTube)
+    type: youtube
+    channel_id: UCBp3w4DCEC64FZr4k9ROxig
+    category: ai
+  - name: All-In Podcast (YouTube)
+    type: youtube
+    channel_id: UCESLZhusAkFfsNsApnjF_Cg
+    category: ai
+  - name: Fireship (YouTube)
+    type: youtube
+    channel_id: UCsBjURrPoezykLs9EqgamOA
     category: ai

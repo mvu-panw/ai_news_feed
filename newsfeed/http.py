@@ -6,6 +6,8 @@ import truststore
 
 USER_AGENT = "Mozilla/5.0 (compatible; ai-news-feed/1.0; +https://github.com/mvu-panw/ai_news_feed)"
 _CTX = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+# Also make third-party libraries (requests-based youtube-transcript-api) use the OS trust store.
+truststore.inject_into_ssl()
 
 
 def get(url: str, timeout: float = 20.0) -> bytes:

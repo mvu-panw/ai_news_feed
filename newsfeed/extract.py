@@ -3,6 +3,7 @@ import logging
 from concurrent.futures import ThreadPoolExecutor
 
 import trafilatura
+from youtube_transcript_api import YouTubeTranscriptApi, YouTubeTranscriptApiException
 
 from . import http
 
@@ -11,7 +12,28 @@ log = logging.getLogger(__name__)
 MAX_CHARS = 1500  # enough for Claude Code to summarize; keeps a whole update within one session
 
 
+VIDEO_SKIP_SECONDS = 60  # intros and sponsor reads
+VIDEO_WINDOW = 1500
+
+
+def _transcript_excerpt(item: dict) -> str:
+    """~3k chars of captions: a window after the intro plus one from the middle. Never persisted."""
+    try:
+        snippets = YouTubeTranscriptApi().fetch(item["video_id"], languages=["en", "en-US", "en-GB"]).snippets
+    except (YouTubeTranscriptApiException, Exception) as exc:  # disabled captions, rate limits, parse changes
+        log.info("no transcript for %s: %s", item["url"], type(exc).__name__)
+        return item["feed_summary"]
+    body = [s for s in snippets if s.start >= VIDEO_SKIP_SECONDS] or snippets
+    text = " ".join(s.text.replace("\n", " ") for s in body)
+    if len(text) <= 2 * VIDEO_WINDOW:
+        return f"[transcript] {text}"
+    mid = len(text) // 2
+    return f"[transcript, excerpts] {text[:VIDEO_WINDOW]} […] {text[mid:mid + VIDEO_WINDOW]} […]"
+
+
 def _extract_one(item: dict) -> str:
+    if item.get("kind") == "video":
+        return _transcript_excerpt(item)
     if item["source"] == "CISA KEV":  # structured already; NVD pages are JS-heavy
         return item["feed_summary"]
     try:

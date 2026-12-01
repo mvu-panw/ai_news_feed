@@ -83,7 +83,7 @@
       {% for item in section.stories %}
       <article data-relevance="{{ item.relevance }}">
         <h4><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></h4>
-        <div class="meta">{{ item.source }} · {{ item.published[:10] }}{% if item.relevance >= 4 %} · <span class="hot">relevance {{ item.relevance }}</span>{% endif %}</div>
+        <div class="meta">{% if item.kind == "video" %}▶ video · {% endif %}{{ item.source }} · {{ item.published[:10] }}{% if item.relevance >= 4 %} · <span class="hot">relevance {{ item.relevance }}</span>{% endif %}</div>
         <p>{{ item.summary }}</p>
         {% if item.why_it_matters %}<p class="why">{{ item.why_it_matters }}</p>{% endif %}
         {% if item.also %}<p class="also">Also covered by: {% for a in item.also %}<a href="{{ a.url }}" title="{{ a.title }}" target="_blank" rel="noopener">{{ a.source }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
