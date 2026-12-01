@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #e4e4e0;
+    --sec: #c2410c; --ai: #4338ca; --accent: #0f766e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121214; --card: #1c1c1f; --text: #ececee; --muted: #9a9aa2; --line: #2c2c31;
+            --sec: #fb923c; --ai: #a5b4fc; --accent: #5eead4; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+  header a, footer a { color: var(--accent); }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0 8px; }
+  .filters button { border: 1px solid var(--line); background: var(--card); color: var(--text);
+                    border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 0.85rem; cursor: pointer; }
+  .filters button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .day { margin-top: 36px; }
+  .day > h2 { font-size: 1.15rem; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .digest { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+  .digest h3 { margin: 0 0 6px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .digest ul { margin: 0; padding-left: 20px; }
+  .section h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin: 24px 0 8px; }
+  .section.security h3 { color: var(--sec); }
+  .section.ai h3 { color: var(--ai); }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+            padding: 14px 18px; margin-bottom: 10px; }
+  article h4 { margin: 0; font-size: 1rem; line-height: 1.35; }
+  article h4 a { color: inherit; text-decoration: none; }
+  article h4 a:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 0.8rem; margin: 2px 0 6px; }
+  .hot { color: var(--sec); font-weight: 600; }
+  article p { margin: 0 0 6px; }
+  .why { color: var(--muted); font-size: 0.92rem; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .tags span { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+  footer ul { padding-left: 18px; columns: 3; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><a href="{{ root }}/index.html" style="color:inherit;text-decoration:none">AI &amp; Security News</a></h1>
+    <p>Daily digest from public feeds, summarized by Claude. Updated {{ built_at }}. Summaries may contain errors; follow the links to the original reporting.</p>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filter by category">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="security" aria-pressed="false">Security</button>
+    <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+    <button type="button" data-filter="top" aria-pressed="false">Relevance 4+</button>
+  </div>
+
+  {% for day in days %}
+  <section class="day">
+    <h2>{{ day.date }} <span class="meta">· {{ day.count }} stories</span></h2>
+    {% if day.digest %}
+    <div class="digest">
+      <h3>Top stories</h3>
+      <ul>{% for b in day.digest %}<li>{{ b }}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+    {% for section in day.sections %}
+    <div class="section {{ section.key }}" data-category="{{ section.key }}">
+      <h3>{{ section.label }}</h3>
+      {% for item in section.stories %}
+      <article data-relevance="{{ item.relevance }}">
+        <h4><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></h4>
+        <div class="meta">{{ item.source }} · {{ item.published[:10] }}{% if item.relevance >= 4 %} · <span class="hot">relevance {{ item.relevance }}</span>{% endif %}</div>
+        <p>{{ item.summary }}</p>
+        {% if item.why_it_matters %}<p class="why">{{ item.why_it_matters }}</p>{% endif %}
+        {% if item.tags %}<div class="tags">{% for t in item.tags %}<span>{{ t }}</span>{% endfor %}</div>{% endif %}
+      </article>
+      {% else %}
+      <p class="empty">Nothing new.</p>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+  {% else %}
+  <p class="empty">No stories yet.</p>
+  {% endfor %}
+
+  <footer>
+    <strong>Archive</strong>
+    <ul>{% for d in all_days %}<li><a href="{{ root }}/archive/{{ d.date }}.html">{{ d.date }}</a> ({{ d.count }})</li>{% endfor %}</ul>
+  </footer>
+</div>
+<script>
+  const buttons = document.querySelectorAll(".filters button");
+  buttons.forEach(btn => btn.addEventListener("click", () => {
+    buttons.forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+    const f = btn.dataset.filter;
+    document.querySelectorAll(".section").forEach(s => {
+      s.hidden = (f === "security" || f === "ai") && s.dataset.category !== f;
+    });
+    document.querySelectorAll("article").forEach(a => {
+      a.hidden = f === "top" && Number(a.dataset.relevance) < 4;
+    });
+  }));
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+# Sources for the daily build. category must be "ai" or "security".
+# type defaults to "rss"; "cisa_kev" uses the CISA Known Exploited Vulnerabilities JSON.
+# Dropped after testing on 2026-12-01: CISA advisories RSS (403), Schneier (403), Anthropic (no RSS feed).
+
+feeds:
+  # --- Security ---
+  - name: Unit 42
+    url: https://unit42.paloaltonetworks.com/feed/
+    category: security
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+    category: security
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+    category: security
+  - name: Krebs on Security
+    url: https://krebsonsecurity.com/feed/
+    category: security
+  - name: SecurityWeek
+    url: https://www.securityweek.com/feed/
+    category: security
+  - name: Dark Reading
+    url: https://www.darkreading.com/rss.xml
+    category: security
+  - name: Google Project Zero
+    url: https://googleprojectzero.blogspot.com/feeds/posts/default
+    category: security
+  - name: CISA KEV
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+    category: security
+    type: cisa_kev
+
+  # --- AI ---
+  - name: OpenAI
+    url: https://openai.com/news/rss.xml
+    category: ai
+  - name: Google DeepMind
+    url: https://deepmind.google/blog/rss.xml
+    category: ai
+  - name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    category: ai
+  - name: NVIDIA Technical Blog
+    url: https://developer.nvidia.com/blog/feed
+    category: ai
+  - name: MIT Technology Review (AI)
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    category: ai
+  - name: The Verge (AI)
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    category: ai
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    category: ai

@@ -1,0 +1,101 @@
+"""Read feeds.yaml and return recent entries as plain dicts."""
+import calendar
+import html
+import json
+import logging
+import re
+from datetime import datetime, timedelta, timezone
+
+import feedparser
+import yaml
+
+from . import http
+from .dedupe import item_id
+
+log = logging.getLogger(__name__)
+
+PER_FEED_CAP = 15
+
+
+def load_feeds(path: str) -> list[dict]:
+    with open(path) as f:
+        feeds = yaml.safe_load(f)["feeds"]
+    for feed in feeds:
+        if feed["category"] not in ("ai", "security"):
+            raise ValueError(f"{feed['name']}: category must be 'ai' or 'security'")
+    return feeds
+
+
+def _strip_html(text: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def _entry_time(entry) -> datetime | None:
+    for key in ("published_parsed", "updated_parsed"):
+        t = entry.get(key)
+        if t:
+            return datetime.fromtimestamp(calendar.timegm(t), tz=timezone.utc)
+    return None
+
+
+def _make_item(feed: dict, title: str, url: str, published: datetime, summary: str) -> dict:
+    return {
+        "id": item_id(url),
+        "title": title.strip(),
+        "url": url,
+        "source": feed["name"],
+        "category": feed["category"],
+        "published": published.isoformat(timespec="seconds"),
+        "feed_summary": summary[:600],
+    }
+
+
+def _fetch_rss(feed: dict, since: datetime) -> list[dict]:
+    parsed = feedparser.parse(http.get(feed["url"]))
+    items = []
+    for entry in parsed.entries:
+        published = _entry_time(entry)
+        url = entry.get("link")
+        if not url or not published or published < since:
+            continue
+        summary = _strip_html(entry.get("summary", ""))
+        items.append(_make_item(feed, entry.get("title", url), url, published, summary))
+    items.sort(key=lambda i: i["published"], reverse=True)
+    return items[:PER_FEED_CAP]
+
+
+def _fetch_cisa_kev(feed: dict, since: datetime) -> list[dict]:
+    data = json.loads(http.get(feed["url"]))
+    items = []
+    for v in data.get("vulnerabilities", []):
+        added = datetime.strptime(v["dateAdded"], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        # KEV only has a date; count anything added on or after the window's start day.
+        if added < since.replace(hour=0, minute=0, second=0, microsecond=0):
+            continue
+        cve = v["cveID"]
+        title = f"{cve}: {v.get('vendorProject', '')} {v.get('product', '')} – {v.get('vulnerabilityName', '')}"
+        summary = v.get("shortDescription", "")
+        if v.get("knownRansomwareCampaignUse") == "Known":
+            summary += " Known to be used in ransomware campaigns."
+        summary += f" CISA remediation due date: {v.get('dueDate', 'n/a')}."
+        url = f"https://nvd.nist.gov/vuln/detail/{cve}"
+        items.append(_make_item(feed, title, url, added, summary))
+    return items
+
+
+FETCHERS = {"rss": _fetch_rss, "cisa_kev": _fetch_cisa_kev}
+
+
+def fetch_all(feeds: list[dict], hours: int = 36) -> list[dict]:
+    since = datetime.now(timezone.utc) - timedelta(hours=hours)
+    items: list[dict] = []
+    for feed in feeds:
+        fetcher = FETCHERS[feed.get("type", "rss")]
+        try:
+            got = fetcher(feed, since)
+            log.info("%-28s %3d recent items", feed["name"], len(got))
+            items.extend(got)
+        except Exception as exc:  # one broken feed shouldn't stop the build
+            log.warning("%-28s FAILED: %s", feed["name"], exc)
+    return items
