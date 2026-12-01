@@ -1,6 +1,10 @@
 # Sources for the daily build. category must be "ai" or "security".
-# type defaults to "rss"; "cisa_kev" uses the CISA Known Exploited Vulnerabilities JSON.
-# Dropped after testing on 2026-12-01: CISA advisories RSS (403), Schneier (403), Anthropic (no RSS feed).
+# type: "rss" (default) | "cisa_kev" (CISA Known Exploited Vulnerabilities JSON)
+#     | "newsroom" (no RSS: article links matched by link_pattern on the listing page; dates from page metadata).
+# category is the default; for general-tech feeds (WSJ, The Information, Protos) stories are re-categorized
+# or dropped as off-topic during /news.
+# Not usable (checked 2026-12-01): CISA advisories RSS and schneier.com (403 to scripts), Reuters (401),
+# OpenCVE (needs a login), thecyberwire.com (no RSS; the podcast feed below is used instead).
 
 feeds:
   # --- Security ---
@@ -24,6 +28,27 @@ feeds:
     category: security
   - name: Google Project Zero
     url: https://googleprojectzero.blogspot.com/feeds/posts/default
+    category: security
+  - name: Risky Business
+    url: https://news.risky.biz/rss/
+    category: security
+  - name: CyberWire Daily
+    url: https://feeds.megaphone.fm/cyberwire-daily-podcast
+    category: security
+  - name: Wired Security
+    url: https://www.wired.com/feed/category/security/latest/rss
+    category: security
+  - name: TechCrunch Security
+    url: https://techcrunch.com/category/security/feed/
+    category: security
+  - name: MIT News (Cybersecurity)
+    url: https://news.mit.edu/rss/topic/cyber-security
+    category: security
+  - name: Protos
+    url: https://protos.com/feed/
+    category: security
+  - name: Palo Alto Networks Security Advisories
+    url: https://security.paloaltonetworks.com/rss.xml
     category: security
   - name: CISA KEV
     url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
@@ -51,4 +76,35 @@ feeds:
     category: ai
   - name: Simon Willison
     url: https://simonwillison.net/atom/everything/
+    category: ai
+  - name: Anthropic
+    url: https://www.anthropic.com/news
+    category: ai
+    type: newsroom
+    link_pattern: 'href="(/news/[a-z0-9-]+)"'
+    exclude: [/news/announcements, /news/features, /news/partnerships, /news/product, /news/policy, /news/research, /news/societal-impacts]
+  - name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: ai
+  - name: WSJ Tech
+    url: https://feeds.content.dowjones.io/public/rss/RSSWSJD
+    category: ai
+  - name: The Information
+    url: https://www.theinformation.com/feed
+    category: ai
+  - name: Fireship
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA
+    category: ai
+  - name: CoreWeave
+    url: https://www.coreweave.com/newsroom
+    category: ai
+    type: newsroom
+    link_pattern: 'href="(/news/[a-z0-9-]+)"'
+  - name: Nebius
+    url: https://nebius.com/newsroom
+    category: ai
+    type: newsroom
+    link_pattern: 'href="(/newsroom/[a-z0-9-]+)"'
+  - name: Lambda
+    url: https://lambda.ai/blog/rss.xml
     category: ai

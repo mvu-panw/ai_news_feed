@@ -1,16 +1,55 @@
 {
  "digests": {
   "2026-12-01": [
-   "Governments are reporting breaches they attribute to AI-driven attack tools. Canada's export-permit portal and the UK's pensions department were both hit, the College Board links its breach to ARTEX, and CISA warned that agentic offensive frameworks are being used against federal, state and critical-infrastructure networks.",
-   "Anthropic published theoretical research showing a quantum attack on the lattice math behind ML-KEM and ML-DSA. Independent cryptographers say it is far from practical at real key sizes and that post-quantum migration should continue; rumors that RSA-2048 had been broken were unfounded.",
-   "Patch now: WP Rocket CVE-2026-125812 (CVSS 9.8) is under automated mass exploitation, and CISA added the Rejetto HFS and TYPO3 flaws to KEV with federal deadlines starting December 3.",
-   "Attackers are going after developer and AI tooling: React2Keys harvested over 50,000 secrets from Next.js hosts, a Docker Sandboxes bug could leak API keys to malicious agent kits, and poisoned coding-agent plug-ins and fake cheat pages are spreading across GitHub and Hugging Face.",
-   "Unit 42 reports that the Iran-linked group CyberAv3ngers has moved from defacing HMIs to manipulating PLC safety controls at U.S. and UK water and energy utilities."
+   {
+    "ids": [
+     "2319b562f8e8",
+     "909046698fe0",
+     "408cb429bd67",
+     "9048977becbc"
+    ],
+    "text": "Governments are reporting breaches they attribute to AI-driven attack tools. Canada's export-permit portal and the UK's pensions department were both hit, the College Board links its breach to ARTEX, and CISA warned that agentic offensive frameworks are being used against federal, state and critical-infrastructure networks."
+   },
+   {
+    "ids": [
+     "2f015bd83c61"
+    ],
+    "text": "Anthropic published theoretical research showing a quantum attack on the lattice math behind ML-KEM and ML-DSA. Independent cryptographers say it is far from practical at real key sizes and that post-quantum migration should continue; rumors that RSA-2048 had been broken were unfounded."
+   },
+   {
+    "ids": [
+     "4f00464e45ca",
+     "a514f13b09a4"
+    ],
+    "text": "Patch now: WP Rocket CVE-2026-125812 (CVSS 9.8) is under automated mass exploitation, and CISA added the Rejetto HFS and TYPO3 flaws to KEV with federal deadlines starting December 3."
+   },
+   {
+    "ids": [
+     "7eab6f6ba55c",
+     "7533c27b713d",
+     "c7d76b70b65a",
+     "31d74a7dcc44"
+    ],
+    "text": "Attackers are going after developer and AI tooling: React2Keys harvested over 50,000 secrets from Next.js hosts, a Docker Sandboxes bug could leak API keys to malicious agent kits, and poisoned coding-agent plug-ins and fake cheat pages are spreading across GitHub and Hugging Face."
+   },
+   {
+    "ids": [
+     "73977f6df9d8"
+    ],
+    "text": "Unit 42 reports that the Iran-linked group CyberAv3ngers has moved from defacing HMIs to manipulating PLC safety controls at U.S. and UK water and energy utilities."
+   }
   ]
  },
  "items": [
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+     "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
+    }
+   ],
    "category": "security",
    "id": "73977f6df9d8",
    "published": "2026-11-30T22:00:04+00:00",
@@ -158,6 +197,18 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "Canada says AI-driven attack breached its export permit system",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+     "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+    }
+   ],
    "category": "security",
    "id": "2319b562f8e8",
    "published": "2026-12-01T06:26:48+00:00",
@@ -176,6 +227,28 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-125160: TYPO3 TYPO3 CMS – TYPO3 CMS Information Disclosure Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) – Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    }
+   ],
    "category": "security",
    "id": "a514f13b09a4",
    "published": "2026-12-01T05:10:24+00:00",
@@ -194,6 +267,38 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+     "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+    },
+    {
+     "source": "MIT Technology Review (AI)",
+     "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+     "source": "MIT Technology Review (AI)",
+     "title": "Here’s what you need to know about AI’s potential threat to encryption",
+     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    },
+    {
+     "source": "The Verge (AI)",
+     "title": "Anthropic seemed poised to end privacy — then its research dropped",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+     "source": "The Verge (AI)",
+     "title": "Anthropic says its AI hasn’t broken current encryption standards",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    }
+   ],
    "category": "security",
    "id": "2f015bd83c61",
    "published": "2026-12-01T02:29:47+00:00",
@@ -284,6 +389,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    }
+   ],
    "category": "security",
    "id": "b7ab9937d581",
    "published": "2026-12-01T16:10:33+00:00",
@@ -301,6 +413,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+   ],
    "category": "security",
    "id": "f5fdefde0bb0",
    "published": "2026-12-01T14:18:36+00:00",
@@ -425,6 +544,18 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+    }
+   ],
    "category": "security",
    "id": "4f00464e45ca",
    "published": "2026-11-30T16:20:14+00:00",
@@ -461,6 +592,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+     "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+    }
+   ],
    "category": "security",
    "id": "7eab6f6ba55c",
    "published": "2026-12-01T11:22:16+00:00",
@@ -865,6 +1003,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "NVIDIA Technical Blog",
+     "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+     "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+    }
+   ],
    "category": "ai",
    "id": "3492d6e522cb",
    "published": "2026-12-01T14:55:32+00:00",

@@ -6,7 +6,10 @@ import logging
 import re
 from datetime import datetime, timedelta, timezone
 
+from urllib.parse import urljoin
+
 import feedparser
+import trafilatura
 import yaml
 
 from . import http
@@ -84,16 +87,45 @@ def _fetch_cisa_kev(feed: dict, since: datetime) -> list[dict]:
     return items
 
 
-FETCHERS = {"rss": _fetch_rss, "cisa_kev": _fetch_cisa_kev}
+NEWSROOM_MAX_LINKS = 12
 
 
-def fetch_all(feeds: list[dict], hours: int = 36) -> list[dict]:
+def _fetch_newsroom(feed: dict, since: datetime, seen: set[str]) -> list[dict]:
+    """Sites without RSS: take article links from the listing page, read each article's date from its metadata.
+
+    feeds.yaml keys: link_pattern (regex; group 1 = href), exclude (hrefs to skip, e.g. category pages)."""
+    page = http.get(feed["url"]).decode("utf-8", "ignore")
+    exclude = set(feed.get("exclude", []))
+    hrefs = [h for h in dict.fromkeys(re.findall(feed["link_pattern"], page)) if h not in exclude]
+    items = []
+    for href in hrefs[:NEWSROOM_MAX_LINKS]:
+        url = urljoin(feed["url"], href)
+        if item_id(url) in seen:
+            continue
+        try:
+            meta = trafilatura.extract_metadata(http.get(url))
+        except Exception as exc:
+            log.info("newsroom page failed %s: %s", url, exc)
+            continue
+        if not meta or not meta.date:
+            continue
+        published = datetime.strptime(meta.date[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        if published < since.replace(hour=0, minute=0, second=0, microsecond=0):
+            continue
+        items.append(_make_item(feed, meta.title or url, url, published, meta.description or ""))
+    return items
+
+
+FETCHERS = {"rss": _fetch_rss, "cisa_kev": _fetch_cisa_kev, "newsroom": _fetch_newsroom}
+
+
+def fetch_all(feeds: list[dict], hours: int = 36, seen: set[str] | None = None) -> list[dict]:
     since = datetime.now(timezone.utc) - timedelta(hours=hours)
     items: list[dict] = []
     for feed in feeds:
-        fetcher = FETCHERS[feed.get("type", "rss")]
+        kind = feed.get("type", "rss")
         try:
-            got = fetcher(feed, since)
+            got = _fetch_newsroom(feed, since, seen or set()) if kind == "newsroom" else FETCHERS[kind](feed, since)
             log.info("%-28s %3d recent items", feed["name"], len(got))
             items.extend(got)
         except Exception as exc:  # one broken feed shouldn't stop the build

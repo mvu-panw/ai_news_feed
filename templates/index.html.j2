@@ -43,6 +43,10 @@
   .why { color: var(--muted); font-size: 0.92rem; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
   .tags span { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .digest li { margin-bottom: 6px; }
+  .srcs { display: block; font-size: 0.8rem; color: var(--muted); }
+  .srcs a, .also a { color: var(--accent); }
+  .also { font-size: 0.85rem; color: var(--muted); }
   .empty { color: var(--muted); font-style: italic; }
   footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
   footer ul { padding-left: 18px; columns: 3; }
@@ -69,7 +73,8 @@
     {% if day.digest %}
     <div class="digest">
       <h3>Top stories</h3>
-      <ul>{% for b in day.digest %}<li>{{ b }}</li>{% endfor %}</ul>
+      <ul>{% for b in day.digest %}<li>{{ b.text }}{% if b.sources %}
+        <span class="srcs">Sources: {% for s in b.sources %}<a href="{{ s.url }}" title="{{ s.title }}" target="_blank" rel="noopener">{{ s.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}</li>{% endfor %}</ul>
     </div>
     {% endif %}
     {% for section in day.sections %}
@@ -81,6 +86,7 @@
         <div class="meta">{{ item.source }} · {{ item.published[:10] }}{% if item.relevance >= 4 %} · <span class="hot">relevance {{ item.relevance }}</span>{% endif %}</div>
         <p>{{ item.summary }}</p>
         {% if item.why_it_matters %}<p class="why">{{ item.why_it_matters }}</p>{% endif %}
+        {% if item.also %}<p class="also">Also covered by: {% for a in item.also %}<a href="{{ a.url }}" title="{{ a.title }}" target="_blank" rel="noopener">{{ a.source }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
         {% if item.tags %}<div class="tags">{% for t in item.tags %}<span>{{ t }}</span>{% endfor %}</div>{% endif %}
       </article>
       {% else %}

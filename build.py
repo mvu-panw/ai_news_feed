@@ -8,10 +8,11 @@
   python build.py render [--preview]
       Render data/items.json → site/. --preview also shows pending stories with their feed summaries.
 
-data/summaries.json format:
-  {"items": [{"id", "summary", "why_it_matters", "tags": [...], "relevance": 1-5}
-             | {"id", "drop": true, "reason": "duplicate of <id>" | "sponsored"}, ...],
-   "digest": ["Top story bullet", ...]}
+data/summaries.json format (one entry per pending item):
+  {"items": [{"id", "summary", "why_it_matters", "tags": [...], "relevance": 1-5, "category"?: "ai"|"security"}
+             | {"id", "duplicate_of": "<kept id>"}          # same story: becomes an extra source link
+             | {"id", "drop": true, "reason": "sponsored"}, ...],   # not published at all
+   "digest": [{"text": "Top story bullet", "ids": ["<item id>", ...]}, ...]}
 """
 import argparse
 import json
@@ -61,7 +62,7 @@ def collect(hours: int | None, limit: int | None) -> None:
     hours = hours or _default_hours(store)
     log.info("reading feeds from the last %dh", hours)
 
-    candidates = fetch.fetch_all(fetch.load_feeds(ROOT / "feeds.yaml"), hours=hours)
+    candidates = fetch.fetch_all(fetch.load_feeds(ROOT / "feeds.yaml"), hours=hours, seen=set(seen))
     recent_titles = [i["title"] for i in store["items"] if i["added"] >= (today - timedelta(days=3)).isoformat()]
     new, duplicate_ids = dedupe.filter_new(candidates, set(seen), recent_titles)
     if limit:
@@ -86,27 +87,48 @@ def apply() -> None:
 
     store = _load(ITEMS_FILE, {"items": [], "digests": {}})
     seen = _load(SEEN_FILE, {})
-    missing, dropped = [], 0
+    missing, dropped, duplicates = [], 0, []
     for item in pending["items"]:
         item.pop("text", None)  # never persist article text: the repo is public
         s = by_id.get(item["id"])
         seen[item["id"]] = date
-        if s and s.get("drop"):  # duplicate story or sponsored/non-news: record as seen, don't publish
+        if s and s.get("duplicate_of"):  # same story elsewhere: keep only as an extra source link
+            duplicates.append((s["duplicate_of"], item))
+            continue
+        if s and s.get("drop"):  # sponsored / non-news / off-topic: record as seen, don't publish
             dropped += 1
             continue
         if s:
             item.pop("feed_summary", None)  # publisher's text; only kept when it's the fallback summary
             item.update(summary=s["summary"], why_it_matters=s.get("why_it_matters", ""),
                         tags=[t.lower() for t in s.get("tags", [])][:5], relevance=int(s.get("relevance", 2)))
+            if s.get("category") in ("ai", "security"):
+                item["category"] = s["category"]
         else:
             missing.append(item["title"])
             item.update(summary=item["feed_summary"], why_it_matters="", tags=[], relevance=2)
         item["added"] = date
         store["items"].append(item)
+
+    published = {i["id"]: i for i in store["items"]}
+    for target, dup in duplicates:
+        if target not in published:
+            log.warning("duplicate_of unknown id %s (%s); dropping", target, dup["title"])
+            continue
+        also = published[target].setdefault("also", [])
+        if all(a["url"] != dup["url"] for a in also):
+            also.append({"source": dup["source"], "title": dup["title"], "url": dup["url"]})
     for item_id in pending["duplicate_ids"]:
         seen[item_id] = date
-    if summaries.get("digest"):
-        store["digests"][date] = summaries["digest"]
+
+    digest = []
+    for bullet in summaries.get("digest", []):
+        ids = [i for i in bullet.get("ids", []) if i in published]
+        if len(ids) != len(bullet.get("ids", [])):
+            log.warning("digest bullet references unknown ids: %s", set(bullet.get("ids", [])) - set(ids))
+        digest.append({"text": bullet["text"], "ids": ids})
+    if digest:
+        store["digests"][date] = digest
 
     item_cutoff = (datetime.fromisoformat(date) - timedelta(days=KEEP_ITEMS_DAYS)).date().isoformat()
     seen_cutoff = (datetime.fromisoformat(date) - timedelta(days=KEEP_SEEN_DAYS)).date().isoformat()
@@ -118,9 +140,10 @@ def apply() -> None:
     _save(SEEN_FILE, seen)
     PENDING_FILE.unlink()
     SUMMARIES_FILE.unlink(missing_ok=True)
-    published = len(pending["items"]) - dropped
-    log.info("applied %s: %d published (%d summarized, %d fell back to feed summary), %d dropped",
-             date, published, published - len(missing), len(missing), dropped)
+    n_pub = len(pending["items"]) - dropped - len(duplicates)
+    log.info("applied %s: %d published (%d summarized, %d fell back to feed summary), "
+             "%d merged as extra sources, %d dropped",
+             date, n_pub, n_pub - len(missing), len(missing), len(duplicates), dropped)
     for title in missing:
         log.warning("no summary for: %s", title)
 

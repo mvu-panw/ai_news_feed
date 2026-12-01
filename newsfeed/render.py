@@ -12,7 +12,34 @@ def _env(template_dir: Path) -> Environment:
     return Environment(loader=FileSystemLoader(template_dir), autoescape=select_autoescape(["html", "j2"]))
 
 
-def _days(items: list[dict], digests: dict[str, list[str]]) -> list[dict]:
+MAX_DIGEST_LINKS = 6
+
+
+def _link(source: str, title: str, url: str) -> dict:
+    return {"source": source, "title": title, "url": url}
+
+
+def _digest(bullets: list, by_id: dict[str, dict]) -> list[dict]:
+    """Each bullet links its stories' own articles first, then other outlets' coverage, up to MAX_DIGEST_LINKS."""
+    out = []
+    for b in bullets:
+        if isinstance(b, str):  # older entries without source ids
+            out.append({"text": b, "sources": []})
+            continue
+        items = [by_id[i] for i in b.get("ids", []) if i in by_id]
+        candidates = [_link(i["source"], i["title"], i["url"]) for i in items]
+        candidates += [_link(a["source"], a["title"], a["url"]) for i in items for a in i.get("also", [])]
+        sources, seen_urls = [], set()
+        for link in candidates:
+            if link["url"] not in seen_urls and len(sources) < MAX_DIGEST_LINKS:
+                seen_urls.add(link["url"])
+                sources.append(link)
+        out.append({"text": b["text"], "sources": sources})
+    return out
+
+
+def _days(items: list[dict], digests: dict[str, list]) -> list[dict]:
+    by_id = {i["id"]: i for i in items}
     by_day: dict[str, list[dict]] = defaultdict(list)
     for item in items:
         by_day[item["added"]].append(item)
@@ -21,7 +48,7 @@ def _days(items: list[dict], digests: dict[str, list[str]]) -> list[dict]:
         day_items = sorted(by_day[date], key=lambda i: (i.get("relevance", 0), i["published"]), reverse=True)
         days.append({
             "date": date,
-            "digest": digests.get(date, []),
+            "digest": _digest(digests.get(date, []), by_id),
             "sections": [
                 {"key": cat, "label": label, "stories": [i for i in day_items if i["category"] == cat]}
                 for cat, label in (("security", "Security"), ("ai", "AI"))
