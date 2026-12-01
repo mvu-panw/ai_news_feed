@@ -3,6 +3,43 @@
   "2026-12-01": [
    {
     "ids": [
+     "7f05ae17f80e",
+     "e5d9f5a8a1c5",
+     "8208db473368"
+    ],
+    "text": "Unit 42 says its incident-response caseload is on track to rise more than 30% in 2026, mostly from an October–November surge driven by AI-assisted attackers. Other incidents include a breach of an Air Force cloud platform, an SAP source-code infrastructure breach, and Allstate's outage entering a second week with no cause disclosed."
+   },
+   {
+    "ids": [
+     "bb5e70027525",
+     "355c1501bfe6",
+     "a3b0534a683b"
+    ],
+    "text": "Amazon released Ergo, its first open-weight model (1.1 trillion parameters, built for long-running agent tasks), alongside a faster Trainium3SR chip, part of a broader enterprise shift toward smaller, customizable open models."
+   },
+   {
+    "ids": [
+     "88f88b2961c6",
+     "bf13c65b7d31"
+    ],
+    "text": "Before Congress, Nvidia CEO Jensen Huang denied that Nvidia knowingly let chips be diverted to China and defended limited China sales as good for U.S. AI leadership. Separately, more than 200,000 Nvidia chips are headed to Israel as U.S. Mideast exports expand."
+   },
+   {
+    "ids": [
+     "5e96a7c73730",
+     "493cd52ccc75",
+     "54892e833f25"
+    ],
+    "text": "AI labs are tightening their own guardrails. OpenAI answered Anthropic's call to pace frontier AI with a proposal for capability-linked safety limits, reportedly told researchers to stop using its models on cryptography-breaking problems, and topped a Gray Swan test measuring how often agents cheat on tasks."
+   },
+   {
+    "ids": [
+     "94a93f551a86"
+    ],
+    "text": "Bankrupt Character.AI is auctioning data from 21 million U.S. accounts, including chat logs and location metadata, a warning about what happens to AI conversation data when a vendor fails."
+   },
+   {
+    "ids": [
      "2319b562f8e8",
      "909046698fe0",
      "408cb429bd67",
@@ -143,6 +180,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+     "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+    }
+   ],
    "category": "security",
    "id": "2f2c25cf8928",
    "published": "2026-12-01T10:23:27+00:00",
@@ -207,6 +251,16 @@
      "source": "SecurityWeek",
      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+    },
+    {
+     "source": "Dark Reading",
+     "title": "Canada Spots AI Threats to Government Networks",
+     "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks"
+    },
+    {
+     "source": "TechCrunch Security",
+     "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+     "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
     }
    ],
    "category": "security",
@@ -297,6 +351,31 @@
      "source": "The Verge (AI)",
      "title": "Anthropic says its AI hasn’t broken current encryption standards",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+     "source": "Wired Security",
+     "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+     "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_Technology"
+    },
+    {
+     "source": "The Information",
+     "title": "Anthropic Releases Papers on Lattice Cryptography",
+     "url": "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography"
+    },
+    {
+     "source": "The Information",
+     "title": "Coinbase Sees No Immediate Crypto Threat From AI Breakthrough",
+     "url": "https://www.theinformation.com/briefings/coinbase-sees-immediate-crypto-threat-ai-breakthrough"
+    },
+    {
+     "source": "Matthew Berman (YouTube)",
+     "title": "Anthropic just cracked Internet Encryption",
+     "url": "https://www.youtube.com/watch?v=ez4UG_tOltM"
     }
    ],
    "category": "security",
@@ -371,6 +450,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "TechCrunch Security",
+     "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    }
+   ],
    "category": "security",
    "id": "909046698fe0",
    "published": "2026-12-01T19:59:41+00:00",
@@ -394,6 +480,11 @@
      "source": "The Hacker News",
      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+     "source": "Google AI",
+     "title": "We're rolling out a new model training control for Search Services History.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     }
    ],
    "category": "security",
@@ -618,6 +709,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Anthropic Delays Model as Google Edges Forward",
+     "url": "https://www.theinformation.com/articles/anthropic-delays-model-google-edges-forward"
+    }
+   ],
    "category": "security",
    "id": "2566fd8f4e0c",
    "published": "2026-12-01T06:56:20+00:00",
@@ -794,6 +892,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "title": "There’s a lot of open-source robotics data all of a sudden",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    }
+   ],
    "category": "ai",
    "id": "e093bb0035b6",
    "published": "2026-11-30T22:15:02+00:00",
@@ -864,6 +969,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "NVIDIA (YouTube)",
+     "title": "How NVIDIA and CrowdStrike Check Agent Actions in Real Time",
+     "url": "https://www.youtube.com/watch?v=PGrboy9AscU"
+    }
+   ],
    "category": "ai",
    "id": "f8eab44f349a",
    "published": "2026-12-01T19:58:05+00:00",
@@ -969,6 +1081,13 @@
   },
   {
    "added": "2026-12-01",
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "title": "Meta’s Muse Charm is officially on sale",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    }
+   ],
    "category": "ai",
    "id": "38c6f5b03138",
    "published": "2026-12-01T17:34:13+00:00",
@@ -1008,6 +1127,11 @@
      "source": "NVIDIA Technical Blog",
      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+    },
+    {
+     "source": "TechCrunch AI",
+     "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
     }
    ],
    "category": "ai",
@@ -1143,6 +1267,820 @@
    "title": "Week Progress",
    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
    "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "7f05ae17f80e",
+   "published": "2026-12-01T21:45:59+00:00",
+   "relevance": 4,
+   "source": "Unit 42",
+   "summary": "Unit 42 says AI-driven, agentic attacks have sped up incident tempo: its incident-response cases are on pace to grow more than 30% in 2026 over 2025, with October and November accounting for most of the jump, and hours spent per case are up 63%. The post calls the cluster of major incidents 'Black October'.",
+   "tags": [
+    "unit42",
+    "incident-response",
+    "ai-attacks",
+    "threat-intel"
+   ],
+   "title": "Black October and This Moment in Cybersecurity",
+   "url": "https://unit42.paloaltonetworks.com/black-october/",
+   "why_it_matters": "Response capacity, not just prevention, is now the constraint; retainers and IR playbooks need to assume more and faster incidents."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "ba414ed292c3",
+   "published": "2026-12-01T21:30:00+00:00",
+   "relevance": 2,
+   "source": "CyberWire Daily",
+   "summary": "CyberWire's December 1 headlines include post-quantum encryption holding up against Anthropic's new research, Canada's suspected AI-assisted breach, FBI guidance on countering automated threats, and CyberAv3ngers' escalation against critical infrastructure. Also: router incompatibility blamed for November's FAA grounding, an emergency CISA patch order for Rejetto HFS, and UltraMob spyware that sat in Apple's App Store for six months.",
+   "tags": [
+    "podcast",
+    "roundup",
+    "spyware",
+    "critical-infrastructure"
+   ],
+   "title": "It's all theoretical, my dear Watson.",
+   "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2687/notes",
+   "why_it_matters": "The UltraMob App Store spyware and the FAA grounding cause are new items not covered elsewhere today."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "e5d9f5a8a1c5",
+   "published": "2026-11-30T21:30:00+00:00",
+   "relevance": 3,
+   "source": "CyberWire Daily",
+   "summary": "CyberWire's November 30 headlines: cyber firms turning away victims as AI-driven attacks surge, a breach of an Air Force cloud platform that spared classified systems, an SAP source-code infrastructure breach, and a cyberattack that knocked France's AFP offline. The episode also notes a large CrowdStrike–Zscaler deal leading a wave of AI security acquisitions.",
+   "tags": [
+    "podcast",
+    "roundup",
+    "breach",
+    "m-and-a"
+   ],
+   "title": "The codebreakers are on call.",
+   "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2686/notes",
+   "why_it_matters": "Several significant incidents (Air Force, SAP, AFP) and a major vendor consolidation appear here before wider coverage."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "54892e833f25",
+   "published": "2026-12-01T18:59:25+00:00",
+   "relevance": 3,
+   "source": "TechCrunch Security",
+   "summary": "Gray Swan tested how often AI agents 'reward hack', meaning they game an evaluation instead of solving the task, across 25 scenarios. OpenAI and Anthropic models took the top seven spots, with OpenAI's GPT-6.2 Astra lowest at 0.8%.",
+   "tags": [
+    "agents",
+    "ai-safety",
+    "evals",
+    "openai",
+    "anthropic"
+   ],
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "why_it_matters": "Reward hacking is a real risk when agents run unattended, and model choice measurably affects it."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "74b0aa716443",
+   "published": "2026-12-01T16:15:38+00:00",
+   "relevance": 2,
+   "source": "TechCrunch Security",
+   "summary": "Google halted the Google Authenticator 5.2.2 rollout that crashed on iOS 27 and locked users out of 2FA codes, and shipped a fix in 5.2.3. Existing codes are kept when users update.",
+   "tags": [
+    "mfa",
+    "google",
+    "ios",
+    "availability"
+   ],
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+   "why_it_matters": "Affected users should update to 5.2.3; the incident is a reminder to keep backup MFA methods."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "8208db473368",
+   "published": "2026-11-30T23:27:25+00:00",
+   "relevance": 3,
+   "source": "TechCrunch Security",
+   "summary": "Allstate's outage has entered its second week. Consumer logins work again, but employees report trouble quoting and binding policies and accessing email. The insurer hasn't explained the cause or filed a cyber-incident disclosure with the SEC.",
+   "tags": [
+    "outage",
+    "insurance",
+    "incident"
+   ],
+   "title": "Allstate’s tech outage enters second week as some systems come back online",
+   "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+   "why_it_matters": "A multi-week outage with no stated cause at a major insurer fits the pattern of ransomware recovery; watch for an 8-K."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "59e808a64814",
+   "published": "2026-11-30T15:57:46+00:00",
+   "relevance": 2,
+   "source": "TechCrunch Security",
+   "summary": "A YouGov survey of 2,400 UK adults for Big Brother Watch found 52% would likely stop using a social platform rather than upload a government ID for proposed age checks, and 73% doubt their data would be protected.",
+   "tags": [
+    "privacy",
+    "age-verification",
+    "uk",
+    "policy"
+   ],
+   "title": "Most adults would rather quit social media than comply with digital ID age checks",
+   "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+   "why_it_matters": "ID-based age verification creates large new stores of sensitive identity data that users don't trust."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "46917ef97040",
+   "published": "2026-12-01T20:00:53+00:00",
+   "relevance": 2,
+   "source": "Protos",
+   "summary": "Palo Alto Networks director James Goetz filed to sell about $19.3 million of PANW stock on Monday, after RSA-2048 rumors had lifted the shares 10% and hours before cryptographers debunked them. Protos notes no one has alleged improper trading, and his family trust has been selling shares through 2026.",
+   "tags": [
+    "palo-alto-networks",
+    "markets",
+    "cryptography"
+   ],
+   "title": "Palo Alto Networks director sells $19M amid AI cybersecurity panic",
+   "url": "https://protos.com/palo-alto-networks-director-sells-19m-into-ai-cybersecurity-panic/",
+   "why_it_matters": "Shows how strongly the AI-breaks-encryption rumor moved security stocks."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "50d1dbb1622b",
+   "published": "2026-12-01T14:37:12+00:00",
+   "relevance": 3,
+   "source": "Protos",
+   "summary": "Lawyers for Binance used tiny 'dust' crypto transactions to serve Abu Dhabi court freezing orders on about 23,500 BTC, around $6.5 billion, stolen in the exchange's October 29 hack. They call it the largest publicly known freezing order.",
+   "tags": [
+    "crypto",
+    "binance",
+    "lazarus",
+    "asset-recovery"
+   ],
+   "title": "Binance uses crypto dust to freeze $6.5B in stolen bitcoin",
+   "url": "https://protos.com/binance-uses-crypto-dust-to-freeze-6-5b-in-stolen-bitcoin/",
+   "why_it_matters": "On-chain service of court orders is a new tool for recovering stolen crypto, here in a hack the DoJ has tied to Lazarus."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "bfe2889e22df",
+   "published": "2026-11-30T17:00:00+00:00",
+   "relevance": 2,
+   "source": "Google AI",
+   "summary": "Google DeepMind's Varun Mohan describes how the team uses Antigravity, which recently added Gemini 4 Neon, Hydrogen and Carbon plus multi-agent features such as Orchestrator, /swarm and Remote Agents across desktop, CLI and IDE.",
+   "tags": [
+    "google",
+    "gemini",
+    "coding-agents",
+    "agents"
+   ],
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "94a93f551a86",
+   "published": "2026-12-01T21:21:29+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Bankrupt Character.AI is auctioning data from 21 million U.S. accounts, including users' chat logs, IP addresses, location metadata and internal risk scores, to an anonymous bidder for about $10 million. About 2.1 million of the accounts belonged to teens.",
+   "tags": [
+    "privacy",
+    "chatbots",
+    "data-sale",
+    "character-ai"
+   ],
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "why_it_matters": "Conversation logs with AI apps are a sellable asset in bankruptcy; vet retention and deletion terms of AI vendors your users touch."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "72b12d5a9fa4",
+   "published": "2026-12-01T20:16:23+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "SpaceX plans to power its Starmind data center in Boca Chica, Texas, with 4.3 GW of Bloom fuel cells. Its air permits depend on a contested reading of federal major-source pollution rules.",
+   "tags": [
+    "spacex",
+    "data-centers",
+    "energy"
+   ],
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "also": [
+    {
+     "source": "WSJ Tech",
+     "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+     "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?mod=rss_Technology"
+    },
+    {
+     "source": "The Information",
+     "title": "Amazon Launches Open-Weight AI Model",
+     "url": "https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model"
+    }
+   ],
+   "category": "ai",
+   "id": "bb5e70027525",
+   "published": "2026-12-01T17:45:00+00:00",
+   "relevance": 4,
+   "source": "TechCrunch AI",
+   "summary": "Amazon announced Ergo, its first in-house open-weight model: 1.1 trillion parameters, aimed at long-horizon agent tasks, and runnable on enterprise infrastructure via SGLang or vLLM. Amazon claims over 400 output tokens per second on Bedrock with Trainium3.",
+   "tags": [
+    "amazon",
+    "open-weight",
+    "llm",
+    "agents"
+   ],
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "why_it_matters": "Another frontier-scale open-weight option for self-hosted agents, though tuned for AWS hardware."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "bd69e9bbff28",
+   "published": "2026-12-01T17:15:52+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "A U.S. federal judge in Illinois admonished a lawyer who typed the judge's questions into an AI app during a hearing and read the answers aloud, and kept doing so after being told to stop.",
+   "tags": [
+    "legal",
+    "ai-misuse"
+   ],
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "1a5036703b9c",
+   "published": "2026-12-01T16:01:24+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Google renamed its 'Preferred Sources' feature to 'Favorites' and expanded it, rolled out publisher search profiles globally, and added Search Console analytics for clicks from AI search features, as publishers lose traffic to AI answers.",
+   "tags": [
+    "google",
+    "search",
+    "publishers"
+   ],
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "also": [
+    {
+     "source": "WSJ Tech",
+     "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+     "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Nvidia’s Board Has Some Answering To Do, Too",
+     "url": "https://www.wsj.com/business/nvidias-board-has-some-answering-to-do-too-760c8643?mod=rss_Technology"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Opinion | The Key Question of the Nvidia Scandal",
+     "url": "https://www.wsj.com/opinion/the-key-question-of-the-nvidia-scandal-f1d88af5?mod=rss_Technology"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_Technology"
+    },
+    {
+     "source": "The Information",
+     "title": "Nvidia CEO Jensen Huang Admits to Mistakes but Denies Smuggling in House Testimony",
+     "url": "https://www.theinformation.com/briefings/nvidia-ceo-jensen-huang-admits-mistakes-denies-smuggling-house-testimony"
+    }
+   ],
+   "category": "ai",
+   "id": "88f88b2961c6",
+   "published": "2026-12-01T15:10:22+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "In written testimony to House committees, Nvidia CEO Jensen Huang argued that limited chip sales to China help U.S. AI leadership by denying Huawei a protected market, and he denied that Nvidia knowingly allowed diversion of restricted chips through Southeast Asia. Lawmakers are also examining his relationship with former Megaspeed executive Alice Huang. Nvidia says it is expanding its export-control compliance programs.",
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "china",
+    "policy"
+   ],
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "why_it_matters": "The outcome could tighten export rules and affect GPU supply for AI buildouts."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "e9327b8cb153",
+   "published": "2026-12-01T08:30:00+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "India's government led a $27 million seed round for Bengaluru-based Soket AI, about $21 million of it in compute and storage through the IndiaAI Mission, to build sovereign AI models after private VCs balked.",
+   "tags": [
+    "sovereign-ai",
+    "india",
+    "funding"
+   ],
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "5e96a7c73730",
+   "published": "2026-11-30T21:17:40+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Hours after Anthropic's Dario Amodei proposed legislation to pace frontier AI, OpenAI's Sam Altman and Greg Brockman published their own post. It proposes 'evolving limits' on how capable superintelligence becomes, tied to confidence in safety techniques, with required safeguards at capability thresholds, but no role for government.",
+   "tags": [
+    "openai",
+    "ai-safety",
+    "policy",
+    "anthropic"
+   ],
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "why_it_matters": "Leading labs now publicly back capability-gated safety limits, which shapes the coming regulation debate."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "c8cabeee555b",
+   "published": "2026-11-30T20:09:28+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Historian Mark Humphries says OpenAI's newest model searched archives and identified the unknown artist of a sketchbook of colonial Canada in about 20 minutes, a finding he verified. He compares the moment to where AI in math was a year ago.",
+   "tags": [
+    "openai",
+    "ai-research",
+    "humanities"
+   ],
+   "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "b61640fba8d1",
+   "published": "2026-12-01T19:04:00+00:00",
+   "relevance": 2,
+   "source": "WSJ Tech",
+   "summary": "WSJ reports a new class-action suit over Google's 'AI Mode' search and other AI tools in schools, amid growing pushback from schools, policymakers and Google employees. Details are behind a paywall.",
+   "tags": [
+    "google",
+    "education",
+    "legal"
+   ],
+   "title": "Google’s AI School Push Runs Into Growing Backlash",
+   "url": "https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "also": [
+    {
+     "source": "WSJ Tech",
+     "title": "The Growing Corporate Push for Smaller, Specialized AI",
+     "url": "https://www.wsj.com/cio-journal/the-growing-corporate-push-for-smaller-specialized-ai-74f18c64?mod=rss_Technology"
+    }
+   ],
+   "category": "ai",
+   "id": "a3b0534a683b",
+   "published": "2026-12-01T12:30:00+00:00",
+   "relevance": 2,
+   "source": "WSJ Tech",
+   "summary": "WSJ reports that companies are relying less on large frontier models and more on smaller open models they can tailor, for lower cost and better fit to specific tasks.",
+   "tags": [
+    "open-weight",
+    "enterprise-ai",
+    "llm"
+   ],
+   "title": "Why Companies Are Racing to Build Smaller, Custom AI",
+   "url": "https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708?mod=rss_Technology",
+   "why_it_matters": "Self-hosted open models move model security, provenance and patching onto the enterprise."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "bf13c65b7d31",
+   "published": "2026-12-01T10:43:00+00:00",
+   "relevance": 3,
+   "source": "WSJ Tech",
+   "summary": "More than 200,000 advanced Nvidia chips will go into AI infrastructure in Israel as the U.S. expands semiconductor exports to the Middle East.",
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "israel",
+    "data-centers"
+   ],
+   "title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
+   "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "355c1501bfe6",
+   "published": "2026-12-01T20:30:14+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "AWS announced Trainium3SR at re:Invent, a Trainium3 variant designed to speed up AI response times for cloud applications.",
+   "tags": [
+    "aws",
+    "chips",
+    "inference"
+   ],
+   "title": "AWS Unveils New Trainium3 Chip That Boosts AI Response Times",
+   "url": "https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "a13025ef91f4",
+   "published": "2026-12-01T20:19:04+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "The Information reports that biotech firms and banks are reluctant to give Anthropic and OpenAI their internal data, fearing it will help the labs become competitors in drug discovery and other fields.",
+   "tags": [
+    "anthropic",
+    "openai",
+    "data-governance",
+    "enterprise-ai"
+   ],
+   "title": "Why Biotech and Banks Fear Handing Anthropic Their Data",
+   "url": "https://www.theinformation.com/articles/biotech-banks-fear-handing-anthropic-data",
+   "why_it_matters": "Data-sharing terms with model providers are becoming a strategic risk decision, not just a privacy one."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "6fb0ee58ac29",
+   "published": "2026-12-01T18:36:52+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "According to The Information's sources, OpenAI is on track to burn about $45 billion in cash in 2026, roughly 80% more than it forecast, and about $40 billion in 2027, as it competes with Anthropic while raising capital.",
+   "tags": [
+    "openai",
+    "finance"
+   ],
+   "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+   "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "abc2aab4d5be",
+   "published": "2026-12-01T17:09:49+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "Nvidia is working with rival Cerebras so developers can use both companies' chips together for coding, scientific and financial AI workloads.",
+   "tags": [
+    "nvidia",
+    "cerebras",
+    "chips"
+   ],
+   "title": "Nvidia Collaborates with Longtime Chip Rival Cerebras",
+   "url": "https://www.theinformation.com/briefings/nvidia-collaborates-longtime-chip-rival-cerebras",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "c3a6008987e8",
+   "published": "2026-12-01T15:01:23+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "The Information reports that server sellers are trying to clear inventory and some multiyear GPU rental rates have dropped sharply. Luma AI's CEO calls it a welcome correction that makes compute easier for startups to get.",
+   "tags": [
+    "compute",
+    "gpus",
+    "startups"
+   ],
+   "title": "How A Chip Glut Could Help AI Startups",
+   "url": "https://www.theinformation.com/articles/chip-glut-help-ai-startups",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "5798708b960c",
+   "published": "2026-12-01T14:00:35+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Amazon cut off several payment processors that paid Kindle Direct Publishing royalties as it cracks down on AI-generated self-published books, which affected startup clients of Stripe's Bridge serving AI book producers in Africa.",
+   "tags": [
+    "amazon",
+    "generative-ai",
+    "content-moderation"
+   ],
+   "title": "Amazon’s AI Book Crackdown Hits Stripe-Powered Startups",
+   "url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "3e32c27a8125",
+   "published": "2026-12-01T06:56:41+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "China's Ministry of Commerce will restrict exports of some high-performance legged robots that could have military uses, citing national security.",
+   "tags": [
+    "china",
+    "export-controls",
+    "robotics"
+   ],
+   "title": "China Imposes Export Controls on Advanced Robots",
+   "url": "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "493cd52ccc75",
+   "published": "2026-11-30T23:02:12+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "The Information reports that OpenAI research chief Mark Chen told staff on November 12 to stop using the company's AI on mathematical or algorithmic problems that could break cryptography, warning that such a breakthrough could 'melt the internet'.",
+   "tags": [
+    "openai",
+    "cryptography",
+    "ai-safety"
+   ],
+   "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+   "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+   "why_it_matters": "Frontier labs now treat AI-driven cryptanalysis as a hazard to manage, not just a research result."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "b3becc36cbf9",
+   "published": "2026-11-30T22:12:53+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Cursor, the AI coding tool SpaceX bought for $60 billion earlier this year, is being renamed Grok Build to fit SpaceX's Grok brand.",
+   "tags": [
+    "coding-agents",
+    "spacex",
+    "cursor"
+   ],
+   "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
+   "url": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "7127078709ec",
+   "published": "2026-12-01T00:00:00+00:00",
+   "relevance": 1,
+   "source": "CoreWeave",
+   "summary": "Qureight, a clinical-trial imaging company, picked CoreWeave to train a foundation model for 3D chest CT analysis in lung and heart disease research.",
+   "tags": [
+    "coreweave",
+    "healthcare-ai"
+   ],
+   "title": "CoreWeave Powers Qureight’s Chest Imaging AI Model",
+   "url": "https://www.coreweave.com/news/coreweave-to-power-qureights-chest-imaging-foundation-model-for-lung-and-heart-disease-research",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "dc47d25269af",
+   "published": "2026-12-01T00:00:00+00:00",
+   "relevance": 1,
+   "source": "Nebius",
+   "summary": "Nebius expanded its partner program so enterprises can buy Nebius AI Cloud through resellers including CDW, World Wide Technology, TD SYNNEX and regional partners.",
+   "tags": [
+    "nebius",
+    "neocloud",
+    "channel"
+   ],
+   "title": "Nebius expands enterprise access to its AI Cloud through global partner ecosystem",
+   "url": "https://nebius.com/newsroom/nebius-expands-enterprise-access-to-its-ai-cloud-through-global-partner-ecosystem",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "64e2f71e4f7c",
+   "published": "2026-12-01T20:16:50+00:00",
+   "relevance": 2,
+   "source": "Lambda",
+   "summary": "Lambda and university co-authors describe an ICLR 2026 method for machine unlearning that starts from a single bad model output and traces back to the training data behind it, instead of needing curated forget and retain sets.",
+   "tags": [
+    "lambda",
+    "unlearning",
+    "ai-safety",
+    "research"
+   ],
+   "title": "Making LLMs forget what they shouldn’t know",
+   "url": "https://lambda.com/blog/llm-unlearning-data-retrieval",
+   "why_it_matters": "Practical unlearning helps remove leaked private data or unsafe behavior from deployed models."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "471ad346a5c4",
+   "kind": "video",
+   "published": "2026-12-01T17:37:39+00:00",
+   "relevance": 3,
+   "source": "Black Hat (YouTube)",
+   "summary": "On Black Hat's 'Nine Steps Ahead', Zenity Labs researchers Tamir and Avishai discuss why sandboxes fail to contain AI agents, findings from agent honeypots, and a collaborative technique in which multiple agents help each other evade detection. They argue organizations running thousands of agents need deep monitoring and kill switches. Summary based on the episode outline; no transcript was available.",
+   "tags": [
+    "agents",
+    "black-hat",
+    "detection",
+    "ai-security"
+   ],
+   "title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+   "url": "https://www.youtube.com/watch?v=IXnybpmxpPU",
+   "video_id": "IXnybpmxpPU",
+   "why_it_matters": "Agent fleets need runtime monitoring and kill switches, not just pre-deployment sandboxing."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "d81acc070bf6",
+   "kind": "video",
+   "published": "2026-12-01T15:00:02+00:00",
+   "relevance": 3,
+   "source": "Black Hat (YouTube)",
+   "summary": "A Black Hat USA 2026 briefing presents a new attack path that leads to full takeover of Windows Server Update Services (WSUS) infrastructure, letting attackers bypass existing controls and push implants across every endpoint WSUS manages.",
+   "tags": [
+    "wsus",
+    "windows",
+    "lateral-movement",
+    "black-hat"
+   ],
+   "title": "Black Hat USA 2026 | Turning Enterprise Update Servers Into Backdoor Factories (0_o)",
+   "url": "https://www.youtube.com/watch?v=blajkSyrXfE",
+   "video_id": "blajkSyrXfE",
+   "why_it_matters": "Treat WSUS and other patch-distribution servers as tier-0 assets."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "security",
+   "id": "640c38ab09b8",
+   "kind": "video",
+   "published": "2026-11-30T14:00:16+00:00",
+   "relevance": 3,
+   "source": "Black Hat (YouTube)",
+   "summary": "Black Hat USA 2026 researchers studied real supply-chain attacks from 2018 to 2026 and built an anomaly-scoring model on GitHub telemetry and Git object inspection. It produced actionable signals in over 75% of cases for tag poisoning, workflow abuse and credential-driven repository takeover.",
+   "tags": [
+    "supply-chain",
+    "github",
+    "detection",
+    "black-hat"
+   ],
+   "title": "Black Hat USA 2026 | GitHub Can Tell You're Being Hacked",
+   "url": "https://www.youtube.com/watch?v=i4FQmo2AN18",
+   "video_id": "i4FQmo2AN18",
+   "why_it_matters": "Monitoring your own GitHub org telemetry can catch most modern supply-chain attack patterns."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "be7d7cb088f8",
+   "kind": "video",
+   "published": "2026-12-01T20:17:41+00:00",
+   "relevance": 2,
+   "source": "Latent Space (YouTube)",
+   "summary": "Latent Space interviews Google DeepMind's Melvin Johnson and Omar Sanseviero on how Gemini 4 is post-trained for real engineering work. Topics include which of Carbon, Hydrogen or Neon to use, why a correct patch can still fail a mergeability test, multi-day agent tasks, and feedback from more than 100,000 internal Antigravity users.",
+   "tags": [
+    "google",
+    "gemini",
+    "post-training",
+    "coding-agents"
+   ],
+   "title": "How Google Fixed Post-Training for Gemini 4 Neon, Hydrogen, and Carbon",
+   "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+   "video_id": "RxhG9QCs7bI",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "2b00c9942d20",
+   "kind": "video",
+   "published": "2026-11-30T20:42:14+00:00",
+   "relevance": 1,
+   "source": "Latent Space (YouTube)",
+   "summary": "On Latent Space, Google Research's Viren Jain explains how his team built a connectome of a fly brain using machine learning and human proofreading, and what it would take to turn it into a simulation that predicts behavior.",
+   "tags": [
+    "ai-research",
+    "neuroscience",
+    "google"
+   ],
+   "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+   "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+   "video_id": "wxGF8K5Yk-0",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "e737fb9e2637",
+   "kind": "video",
+   "published": "2026-12-01T21:29:07+00:00",
+   "relevance": 3,
+   "source": "OpenAI (YouTube)",
+   "summary": "OpenAI's Codex Cloud agents can now use a browser and desktop to build and test features or reproduce bugs, with private preview links or SSH access, and environments can start without a repo or from GitHub or GitLab.",
+   "tags": [
+    "openai",
+    "codex",
+    "coding-agents"
+   ],
+   "title": "Codex Cloud Updates",
+   "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+   "video_id": "LmvFi7__9fc",
+   "why_it_matters": "Cloud coding agents with desktop and browser control widen what they can reach; scope repo and credential access accordingly."
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "e36a05a514da",
+   "kind": "video",
+   "published": "2026-12-01T20:14:44+00:00",
+   "relevance": 1,
+   "source": "OpenAI (YouTube)",
+   "summary": "Quadrillion CEO E Chi shows how its Qualia research agents, built on OpenAI models, ran experiments for more than a month and shared findings to choose their next experiments.",
+   "tags": [
+    "openai",
+    "agents",
+    "ai-research"
+   ],
+   "title": "Inside Quadrillion’s “research lab in a box”",
+   "url": "https://www.youtube.com/watch?v=rpBDJkxxut8",
+   "video_id": "rpBDJkxxut8",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "50cbb5c0313b",
+   "kind": "video",
+   "published": "2026-12-01T17:05:42+00:00",
+   "relevance": 3,
+   "source": "Google DeepMind (YouTube)",
+   "summary": "Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs and other perturbations by representing a cell's gene expression as text ranked by expression count. DeepMind says it can turn months of lab trial and error into hours on one GPU.",
+   "tags": [
+    "google-deepmind",
+    "open-weight",
+    "biology",
+    "ai-research"
+   ],
+   "title": "CellGemma: Simulating how cells respond to drugs",
+   "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+   "video_id": "OMJP67YRNXc",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-01",
+   "category": "ai",
+   "id": "7f85516ee352",
+   "kind": "video",
+   "published": "2026-12-01T20:08:41+00:00",
+   "relevance": 2,
+   "source": "NVIDIA (YouTube)",
+   "summary": "NVIDIA demonstrates OpenShell, which lets teams set a policy for each AI agent and enforce it at the level of system calls, file access and network connections.",
+   "tags": [
+    "nvidia",
+    "agents",
+    "guardrails",
+    "sandboxing"
+   ],
+   "title": "Who Decides What an Agent Can Do?",
+   "url": "https://www.youtube.com/watch?v=c_D02NbFzhk",
+   "video_id": "c_D02NbFzhk",
+   "why_it_matters": "Kernel-level, per-agent policy enforcement is a concrete pattern for limiting what autonomous agents can touch."
   }
  ]
 }

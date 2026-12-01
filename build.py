@@ -127,8 +127,9 @@ def apply() -> None:
         if len(ids) != len(bullet.get("ids", [])):
             log.warning("digest bullet references unknown ids: %s", set(bullet.get("ids", [])) - set(ids))
         digest.append({"text": bullet["text"], "ids": ids})
-    if digest:
-        store["digests"][date] = digest
+    if digest:  # a second update on the same date adds its bullets in front of the earlier ones
+        earlier = [b for b in store["digests"].get(date, []) if b not in digest]
+        store["digests"][date] = digest + earlier
 
     item_cutoff = (datetime.fromisoformat(date) - timedelta(days=KEEP_ITEMS_DAYS)).date().isoformat()
     seen_cutoff = (datetime.fromisoformat(date) - timedelta(days=KEEP_SEEN_DAYS)).date().isoformat()
