@@ -8,7 +8,7 @@ from . import http
 
 log = logging.getLogger(__name__)
 
-MAX_CHARS = 12000  # enough for a summary; keeps each Claude batch a predictable size
+MAX_CHARS = 1500  # enough for Claude Code to summarize; keeps a whole update within one session
 
 
 def _extract_one(item: dict) -> str:
@@ -23,8 +23,7 @@ def _extract_one(item: dict) -> str:
     if not text or len(text) < 200:  # paywall, JS-only page, or a stub
         return item["feed_summary"]
     if len(text) > MAX_CHARS:
-        log.info("article text cut to %d chars: %s", MAX_CHARS, item["url"])
-        text = text[:MAX_CHARS]
+        text = text[:MAX_CHARS] + " […]"
     return text
 
 

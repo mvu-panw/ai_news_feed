@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 site/
+data/pending.json
+data/summaries.json
