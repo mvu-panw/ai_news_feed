@@ -12,6 +12,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python build.py apply                             # data/summaries.json + pending → data/items.json, seen.json
 .venv/bin/python build.py render [--preview]                # → site/ (--preview shows pending stories unsummarized)
 python3 -m http.server -d site 8080
+.venv/bin/python -c "from newsfeed.http import get; print(get('URL')[:300])"   # check a feed before adding it
 ```
 
 No test suite or linter.
@@ -28,6 +29,6 @@ No test suite or linter.
 
 ## Deploy
 
-`.github/workflows/build.yml` runs on every push to `main`: it runs `build.py render` and deploys `site/` to Pages. It has no schedule and no secrets. `site/` is gitignored.
+`.github/workflows/build.yml` runs on every push to `main`: it runs `build.py render` and deploys `site/` to Pages. It has no schedule and no secrets. `site/` is gitignored. To redeploy without a new commit (e.g. after a transient Pages failure), run `gh workflow run build.yml`; it has a `workflow_dispatch` trigger.
 
 Before adding a feed to `feeds.yaml`, test it through `newsfeed.http.get`. CISA's advisories RSS and schneier.com return 403 to scripted clients; Anthropic has no RSS feed.
