@@ -259,6 +259,37 @@
     ],
     "text": "OpenAI shipped GPT-6.3 Astra and Skydive fast computer use, Google launched Gemini agent, and Anthropic said misalignment risk has risen with its newest internal model."
    }
+  ],
+  "2026-12-15": [
+   {
+    "ids": [
+     "97523fa24044",
+     "d27de7531061"
+    ],
+    "text": "NemesIIS has turned into a worm: ESET's Autohunt scans and exploits IIS servers by itself, and Trend Micro disclosed a partner-portal breach through the bug."
+   },
+   {
+    "ids": [
+     "62d3a9ee5217",
+     "1ac973e1f6fc"
+    ],
+    "text": "Agent-driven attackers keep hitting new targets: a suspected AI agent exploited Citrix NetScaler SVM CVE-2026-141110 days after the patch, and an Artex-derived framework poisoned Deutz's engine-diagnostic updates to infect 1,000+ devices."
+   },
+   {
+    "ids": [
+     "f494f82dd375",
+     "652ce9ff54f4"
+    ],
+    "text": "More supply chain abuse of developer and site tooling: 16 Open VSX Solidity extensions use Ethereum for C2, and the Popup Maker WordPress plugin's notice feed pushed malicious JavaScript."
+   },
+   {
+    "ids": [
+     "0f14ce5d6915",
+     "3af27a1cda6b",
+     "cb009366685f"
+    ],
+    "text": "Nvidia paused some legal China chip shipments amid probes, OpenAI proposed a federal AI safety agency, and the UK told Meta to let rival AI agents back on WhatsApp."
+   }
   ]
  },
  "items": [
@@ -6973,6 +7004,13 @@
   },
   {
    "added": "2026-12-14",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+    }
+   ],
    "category": "security",
    "id": "2e4e0e7733c5",
    "published": "2026-12-14T13:16:33+00:00",
@@ -7008,6 +7046,13 @@
   },
   {
    "added": "2026-12-14",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "Official Windows Mailbird installer compromised to push malware",
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    }
+   ],
    "category": "security",
    "id": "e79eb756a4d3",
    "published": "2026-12-14T10:59:08+00:00",
@@ -7215,6 +7260,11 @@
      "source": "The Hacker News",
      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+     "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
     }
    ],
    "category": "security",
@@ -7476,6 +7526,11 @@
      "source": "TechCrunch Security",
      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+     "source": "Dark Reading",
+     "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
     }
    ],
    "category": "security",
@@ -8329,6 +8384,11 @@
      "source": "OpenAI (YouTube)",
      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
      "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
+    },
+    {
+     "source": "OpenAI (YouTube)",
+     "title": "Meet Skydive in ChatGPT",
+     "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc"
     }
    ],
    "category": "ai",
@@ -8887,6 +8947,11 @@
      "source": "TechCrunch AI",
      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+     "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?mod=rss_Technology"
     }
    ],
    "category": "ai",
@@ -9177,6 +9242,11 @@
      "source": "The Information",
      "title": "Google Adds AI Agent to Gemini App",
      "url": "https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app"
+    },
+    {
+     "source": "The Information",
+     "title": "What Google’s New Agent Can and Can’t Do",
+     "url": "https://www.theinformation.com/articles/googles-new-agent-can"
     }
    ],
    "category": "ai",
@@ -9523,6 +9593,13 @@
   },
   {
    "added": "2026-12-14",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation",
+     "url": "https://www.theinformation.com/articles/nvidias-chip-rental-plan-reduce-near-term-revenue-raise-depreciation"
+    }
+   ],
    "category": "ai",
    "id": "624f821e9649",
    "published": "2026-12-13T17:31:07+00:00",
@@ -9688,6 +9765,805 @@
    "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
    "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
    "video_id": "6wnC6cTiHW0",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "f494f82dd375",
+   "published": "2026-12-15T15:00:08+00:00",
+   "relevance": 4,
+   "source": "Unit 42",
+   "summary": "Unit 42 found 16 malicious Open VSX extensions typosquatting popular Solidity linters. They worked as real linters but set up persistence on Windows, macOS and Linux, pulled the next-stage URL from an attacker-controlled Ethereum smart contract, and loaded a trojan hidden in a JPEG directly into memory.",
+   "tags": [
+    "supply-chain",
+    "vscode",
+    "blockchain",
+    "malware"
+   ],
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+   "why_it_matters": "Blockchain-hosted C2 can't be taken down like a domain, so extension allowlisting in VS Code-compatible editors matters more."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "a89e24ab0fa3",
+   "published": "2026-12-14T23:00:26+00:00",
+   "relevance": 3,
+   "source": "Unit 42",
+   "summary": "Unit 42 tracks Booba Project (CL-CRI-1316), a double-extortion ransomware group first seen in mid-2026 that has grown to about 95 listed victims (114 claimed per SOCRadar) by Dec. 9, with healthcare its most common target and activity surging since October.",
+   "tags": [
+    "ransomware",
+    "healthcare",
+    "threat-intel"
+   ],
+   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+   "why_it_matters": "A fast-growing group focused on hospitals; healthcare defenders should review its TTPs."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "16cdedc1bf5d",
+   "published": "2026-12-15T14:27:17+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Researchers Talal Haj Bakry and Tommy Mysk say iOS 27.3 reintroduced an iCloud Private Relay leak that exposes a device's real IP address through WebTransport, a bug Apple had fixed in August.",
+   "tags": [
+    "apple",
+    "privacy",
+    "ios"
+   ],
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "why_it_matters": "Users relying on Private Relay for IP privacy aren't protected on 27.3 until Apple fixes the regression."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "d1fe99877d8e",
+   "published": "2026-12-15T12:40:00+00:00",
+   "relevance": 2,
+   "source": "The Hacker News",
+   "summary": "ANY.RUN's 2026 threat report, from 5.9 million sandbox runs, says the EvilTokens and Forg365 phishing kits made up 38.8% of tracked phishing detections by Q4 and loaders overtook infostealers.",
+   "tags": [
+    "phishing",
+    "threat-intel",
+    "report"
+   ],
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "62d3a9ee5217",
+   "published": "2026-12-15T12:35:00+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Defused Cyber says a suspected AI pentest agent rotating across three IPs exploited Citrix NetScaler SVM CVE-2026-141110 (CVSS 9.4), an auth bypass of the SVM management interface patched last week, and stole configurations over a six-hour attack.",
+   "tags": [
+    "citrix",
+    "cve",
+    "agents",
+    "edge"
+   ],
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "why_it_matters": "Another just-patched edge bug exploited by an agent within days; keep NetScaler management interfaces off untrusted networks."
+  },
+  {
+   "added": "2026-12-15",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    }
+   ],
+   "category": "security",
+   "id": "97523fa24044",
+   "published": "2026-12-15T09:27:30+00:00",
+   "relevance": 5,
+   "source": "The Hacker News",
+   "summary": "ESET found NemesIIS Autohunt, a self-spreading worm exploiting CVE-2026-142748 in ASP.NET/IIS. It picks a country (70% from a preferred list of 34 including the U.S., China and Russia), scans a random /16 on ports 80 and 443 with 512 threads, fingerprints IIS hosts, exploits and reports them.",
+   "tags": [
+    "nemesiis",
+    "worm",
+    "iis",
+    "cve"
+   ],
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "why_it_matters": "Worm-driven scanning means any unpatched IIS server will be found quickly."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "c3ab90fb3a92",
+   "published": "2026-12-15T08:46:42+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Socket found 19 malicious Firefox add-ons on the official store posing as diagnostic tools that steal Banco do Brasil corporate banking credentials, session cookies and one-time codes.",
+   "tags": [
+    "browser-extensions",
+    "banking",
+    "malware"
+   ],
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "d27de7531061",
+   "published": "2026-12-15T16:00:30+00:00",
+   "relevance": 4,
+   "source": "BleepingComputer",
+   "summary": "Trend Micro disclosed that attackers exploited NemesIIS on one of its IIS servers and stole partner portal data, including names, emails, usernames and portal passwords. It says it found more than 50,000 potentially affected assets across the group.",
+   "tags": [
+    "nemesiis",
+    "breach",
+    "vendor"
+   ],
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "why_it_matters": "Even a security vendor got breached through NemesIIS; partners should reset portal credentials."
+  },
+  {
+   "added": "2026-12-15",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+    }
+   ],
+   "category": "security",
+   "id": "21efcfd34c8e",
+   "published": "2026-12-15T11:14:19+00:00",
+   "relevance": 3,
+   "source": "BleepingComputer",
+   "summary": "Woolworths says a cyberattack that forced it to shut online shopping cost about A$180 million in sales; it disclosed separately that attackers accessed data on up to 14 million customers.",
+   "tags": [
+    "retail",
+    "incident",
+    "australia"
+   ],
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "6b84c6e30605",
+   "published": "2026-12-15T09:54:27+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Microsoft warned that PCs without TPM 2.0 may freeze or slow down after the November 2026 security updates.",
+   "tags": [
+    "windows",
+    "patching"
+   ],
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "c6f5d900e7d6",
+   "published": "2026-12-15T08:47:51+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Microsoft is pushing emergency hotpatches after the December hotpatch updates (KB5135659, KB5143587, KB5143900) left some enterprise Windows Server 2025 and Windows 11 24H2+ devices unable to boot.",
+   "tags": [
+    "windows",
+    "patching"
+   ],
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "4ab0e34e5b5e",
+   "published": "2026-12-15T07:29:12+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Barnes & Noble says hackers exposed customer data by breaching one of its e-commerce service providers.",
+   "tags": [
+    "breach",
+    "retail",
+    "third-party"
+   ],
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "652ce9ff54f4",
+   "published": "2026-12-14T21:56:54+00:00",
+   "relevance": 3,
+   "source": "BleepingComputer",
+   "summary": "Wordfence says attackers abused the official community-notice feed of the Popup Maker WordPress plugin (versions 1.17.1–1.24.0) to push malicious JavaScript to sites; 1.25.0 removes the feed.",
+   "tags": [
+    "wordpress",
+    "supply-chain"
+   ],
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "why_it_matters": "Update Popup Maker and check sites for injected scripts."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "2d9fee8052b0",
+   "published": "2026-12-15T13:19:29+00:00",
+   "relevance": 3,
+   "source": "SecurityWeek",
+   "summary": "The EU sanctioned three Iranians tied to October and November attacks that exploited refrigeration controllers in more than 700 European supermarkets, pushing temperatures to 50°C.",
+   "tags": [
+    "iran",
+    "sanctions",
+    "ot"
+   ],
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "1ac973e1f6fc",
+   "published": "2026-12-15T12:54:33+00:00",
+   "relevance": 4,
+   "source": "SecurityWeek",
+   "summary": "Microsoft says attackers compromised a domain serving updates for Deutz AG's SerDia engine-diagnostic software and pushed credential-stealing updates, infecting over a thousand devices at hundreds of organizations since Dec. 2. The campaign was likely automated with an Artex-derived agentic offensive framework.",
+   "tags": [
+    "supply-chain",
+    "agents",
+    "ot",
+    "credentials"
+   ],
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "why_it_matters": "Industrial vendor update channels are being targeted with agent automation; verify update sources for OT tooling."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "633d4c36f9af",
+   "published": "2026-12-15T12:28:46+00:00",
+   "relevance": 3,
+   "source": "SecurityWeek",
+   "summary": "Apple published 10 advisories fixing 347 vulnerabilities, including libxslt CVE-2026-125350, which was exploited against Chrome users; Apple has seen no exploitation against its own users.",
+   "tags": [
+    "apple",
+    "patching",
+    "cve"
+   ],
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "ac3b38ccaa38",
+   "published": "2026-12-14T20:49:59+00:00",
+   "relevance": 2,
+   "source": "Dark Reading",
+   "summary": "Dark Reading covers StormBamboo's spear-phishing of Tibetan targets with Nepal-Tibet flood lures that deliver the Sliver implant.",
+   "tags": [
+    "apt",
+    "china",
+    "phishing"
+   ],
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "8f6dfb34d92b",
+   "published": "2026-12-14T21:30:00+00:00",
+   "relevance": 2,
+   "source": "CyberWire Daily",
+   "summary": "CyberWire's roundup: Microsoft urges Congress to pass AI guardrails, a DHS watchdog faults CISA for deploying untested tools, the G20 favors AI deregulation, and recaps of the NemesIIS government hacks and Vite exploitation.",
+   "tags": [
+    "podcast",
+    "recap"
+   ],
+   "title": "The AI race needs a rulebook.",
+   "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2696/notes",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "security",
+   "id": "2f84b23656d7",
+   "published": "2026-12-15T14:28:43+00:00",
+   "relevance": 3,
+   "source": "TechCrunch Security",
+   "summary": "MetLife told the SEC that a Nov. 18 cyberattack exposed information in its U.S. group benefits portal, though benefits delivery wasn't affected.",
+   "tags": [
+    "breach",
+    "insurance"
+   ],
+   "title": "MetLife confirms data breach after November cyberattack",
+   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "6276ecf02783",
+   "published": "2026-12-15T06:00:00+00:00",
+   "relevance": 2,
+   "source": "OpenAI",
+   "summary": "OpenAI's enterprise data shows median firms more than doubled AI use in 2026, but the gap to the top 10% widened from 4.9× to 8.1×; agents operating software were 7× as common at leading firms. Enterprises can now compare themselves via Sign in with ChatGPT.",
+   "tags": [
+    "openai",
+    "enterprise",
+    "adoption"
+   ],
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "6b47347d51fb",
+   "published": "2026-12-14T18:00:00+00:00",
+   "relevance": 2,
+   "source": "OpenAI",
+   "summary": "An OpenAI staffer's personal essay asks whether insurance can support independent third-party assessment of frontier AI.",
+   "tags": [
+    "governance",
+    "insurance"
+   ],
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "763f7b94f118",
+   "published": "2026-12-14T12:00:00+00:00",
+   "relevance": 2,
+   "source": "OpenAI",
+   "summary": "OpenAI writes about keeping humans able to understand and oversee decisions as they delegate more to superintelligent systems.",
+   "tags": [
+    "openai",
+    "alignment"
+   ],
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "ba2aeecae33d",
+   "published": "2026-12-15T15:47:52+00:00",
+   "relevance": 2,
+   "source": "Hugging Face",
+   "summary": "Ash runs a real SO-101 robot arm from an 8 GB Jetson Orin Nano Super, using skills learned only in simulation.",
+   "tags": [
+    "robotics",
+    "edge"
+   ],
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "7b1a45eb0a6a",
+   "published": "2026-12-15T15:13:08+00:00",
+   "relevance": 2,
+   "source": "Hugging Face",
+   "summary": "A Hugging Face post shows using adaptive synthetic data to fix systematic weaknesses in tabular foundation models.",
+   "tags": [
+    "research",
+    "tabular"
+   ],
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "a914997cff1f",
+   "published": "2026-12-15T00:00:00+00:00",
+   "relevance": 2,
+   "source": "Hugging Face",
+   "summary": "Gradium open-sourced three tiny Phonon TTS models (4.5M–6.8M parameters, down to 11.5 MB) for microcontrollers and older devices.",
+   "tags": [
+    "speech",
+    "open-source"
+   ],
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "5bd7598fafbd",
+   "published": "2026-12-15T16:00:00+00:00",
+   "relevance": 3,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA released Nemotron 3.5 Decision, a model for fast, bounded agent judgment calls like tool choice, action safety and routing, instead of full LLM reasoning.",
+   "tags": [
+    "nvidia",
+    "agents",
+    "nemotron"
+   ],
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "why_it_matters": "Cheap per-step classifiers can make agent safety checks practical at scale."
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "1a4019df5835",
+   "published": "2026-12-15T08:24:23+00:00",
+   "relevance": 2,
+   "source": "MIT Technology Review (AI)",
+   "summary": "An MIT Technology Review essay argues robots can plan well but must practice motion on their own bodies to execute reliably.",
+   "tags": [
+    "robotics"
+   ],
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "4444941c659e",
+   "published": "2026-12-15T16:03:16+00:00",
+   "relevance": 1,
+   "source": "The Verge (AI)",
+   "summary": "Brokerage Public opened a waitlist for Public Pro, a trading platform with a built-in AI assistant that builds custom tools.",
+   "tags": [
+    "fintech"
+   ],
+   "title": "Public’s new trading platform is built around AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "888e719ecb36",
+   "published": "2026-12-15T11:30:59+00:00",
+   "relevance": 1,
+   "source": "The Verge (AI)",
+   "summary": "Fujifilm warned that installing non-genuine firmware, a trend fueled by AI-assisted coding, may damage cameras or void warranties.",
+   "tags": [
+    "ai-coding"
+   ],
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "9225170b8e4b",
+   "published": "2026-12-14T23:01:10+00:00",
+   "relevance": 2,
+   "source": "Simon Willison",
+   "summary": "Willison quotes Sarah Drasner: AI removes much of WASM's tooling friction and creates demand for fast portable sandboxes, including for agent-generated code.",
+   "tags": [
+    "wasm",
+    "sandbox",
+    "agents"
+   ],
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "d2e5e381a1ad",
+   "published": "2026-12-15T15:00:00+00:00",
+   "relevance": 2,
+   "source": "Google AI",
+   "summary": "Google published early data on how scientists use AI tools in research.",
+   "tags": [
+    "google",
+    "science"
+   ],
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "aaba4e5903a3",
+   "published": "2026-12-15T14:00:00+00:00",
+   "relevance": 2,
+   "source": "Google AI",
+   "summary": "Google's AI & Economy ATLAS 2.0, from 60 million AI interactions, finds AI use spreading steadily but unevenly, especially among young adults.",
+   "tags": [
+    "google",
+    "adoption"
+   ],
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Nvidia halts China shipment of export-compliant AI chips",
+     "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips"
+    }
+   ],
+   "category": "ai",
+   "id": "0f14ce5d6915",
+   "published": "2026-12-15T15:11:14+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Reuters reports Nvidia is pausing shipments of some AI chips to China that U.S. rules still allow, amid probes tied to CEO Jensen Huang; The Information names the L20, RTX Pro 5000 and RTX Pro 6000D.",
+   "tags": [
+    "nvidia",
+    "china",
+    "export-controls"
+   ],
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "2451a939ecd7",
+   "published": "2026-12-15T14:00:00+00:00",
+   "relevance": 1,
+   "source": "TechCrunch AI",
+   "summary": "Freebuff, an ad-supported AI assistant and coding agent, raised a $15 million Series A.",
+   "tags": [
+    "funding",
+    "ai-coding"
+   ],
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "cb009366685f",
+   "published": "2026-12-15T12:41:58+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "The UK CMA ordered Meta to allow third-party AI agents on WhatsApp during its competition probe, after Instinct was cut off from WhatsApp on Dec. 14 under Meta's Business API chatbot ban.",
+   "tags": [
+    "meta",
+    "regulation",
+    "agents"
+   ],
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "9eb48f9693ec",
+   "published": "2026-12-15T12:24:20+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Claude can now build custom home-screen widgets on iOS and Android from a description, optionally drawing on connected apps; it's available on Pro, Max and Ultra plans.",
+   "tags": [
+    "anthropic",
+    "mobile"
+   ],
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "c8211fa74e7c",
+   "published": "2026-12-15T12:00:00+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Neuralwatt says its software can roughly double inference capacity in existing data centers without new power.",
+   "tags": [
+    "inference",
+    "energy"
+   ],
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "also": [
+    {
+     "source": "WSJ Tech",
+     "title": "Oracle Earnings Give Nasdaq a Lift",
+     "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_Technology"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Oracle Sits on an AI Knife-Edge",
+     "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_Technology"
+    },
+    {
+     "source": "The Information",
+     "title": "Oracle Burned $24.4 Billion In November Quarter But Says the Trend Will Reverse",
+     "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse"
+    }
+   ],
+   "category": "ai",
+   "id": "375bba7ee0e5",
+   "published": "2026-12-15T00:46:47+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Oracle says its AI build-out is fully funded through fiscal 2030 and finished its gigawatt-scale Abilene campus early, but burned a record $24.4 billion in the November quarter.",
+   "tags": [
+    "oracle",
+    "data-centers"
+   ],
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "1efe02627213",
+   "published": "2026-12-14T20:41:52+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Perplexity CEO Aravind Srinivas said the company closed a round at a $35 billion valuation with major backing from Nvidia.",
+   "tags": [
+    "funding",
+    "perplexity"
+   ],
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "159b9c9c724d",
+   "published": "2026-12-14T17:00:00+00:00",
+   "relevance": 1,
+   "source": "TechCrunch AI",
+   "summary": "Kara raised an $8.2 million seed to cool AI chips with lab-grown diamond.",
+   "tags": [
+    "data-centers",
+    "funding"
+   ],
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "3bb9c66ddb18",
+   "published": "2026-12-15T08:03:00+00:00",
+   "relevance": 3,
+   "source": "WSJ Tech",
+   "summary": "DeepSeek released an upgrade to its main model, trained on both Nvidia and Huawei chips, the WSJ reports.",
+   "tags": [
+    "deepseek",
+    "china",
+    "model-release"
+   ],
+   "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "0301adead179",
+   "published": "2026-12-15T15:00:38+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Exa, a search engine built for AI agents, has doubled monthly revenue since early November with gross margins above 60%, and recently raised $500 million.",
+   "tags": [
+    "agents",
+    "search",
+    "funding"
+   ],
+   "title": "Exa, a Search Engine for Agents, Doubles Monthly Revenue",
+   "url": "https://www.theinformation.com/articles/exa-search-engine-agents-doubles-monthly-revenue",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "3af27a1cda6b",
+   "published": "2026-12-15T14:55:27+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "OpenAI proposed a new federal agency to set AI safety standards, working alongside an international counterpart so no company or country trades away human control in the race.",
+   "tags": [
+    "openai",
+    "policy",
+    "regulation"
+   ],
+   "title": "OpenAI Proposes New Federal Agency to Oversee AI",
+   "url": "https://www.theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "5f910be05770",
+   "published": "2026-12-15T09:03:01+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "Two congressmen wrote to Mercor, Surge AI, AfterQuery and Turing raising concerns that they sell AI training data and services to Chinese developers.",
+   "tags": [
+    "data-labeling",
+    "china",
+    "policy"
+   ],
+   "title": "Lawmakers Press Mercor, Surge and Others Over China Business",
+   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "3200e2c33d84",
+   "published": "2026-12-15T00:07:49+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "Cloudflare announced a seven-year, $8.6 billion deal with an unnamed U.S. AI company, mostly ($7.9B) for CPU compute.",
+   "tags": [
+    "cloudflare",
+    "compute"
+   ],
+   "title": "Cloudflare Announces $8.6 Billion Deal With Unnamed Customer",
+   "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-15",
+   "category": "ai",
+   "id": "e00fde4e044e",
+   "published": "2026-12-15T00:02:50+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Reuters reports UK neocloud Nscale discussed a Google equity investment tied to buying Google TPUs.",
+   "tags": [
+    "neocloud",
+    "google",
+    "tpu"
+   ],
+   "title": "Nscale Said to Have Discussed Google Investment, Chip Deal",
+   "url": "https://www.theinformation.com/briefings/nscale-said-discussed-google-investment-chip-deal",
    "why_it_matters": ""
   }
  ]
