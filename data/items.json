@@ -332,6 +332,48 @@
     ],
     "text": "Four states sued OpenAI, Anthropic, Google, Meta and others to halt 'ultrahazardous' frontier AI development, while Anthropic, OpenAI and Meta jointly exposed a Russian military recruitment operation that abused their models."
    }
+  ],
+  "2026-12-17": [
+   {
+    "ids": [
+     "0c1d4ffefa78",
+     "7829509fb294",
+     "eab27b375606",
+     "d8320cc8fcca",
+     "bd106659f970"
+    ],
+    "text": "Edge and server bugs under active attack: Cisco ASA/FTD VPN CVE-2026-131524 (CVSS 10), Barracuda ESG with log wiping, Microsoft's IIS2Bleed HTTP.sys leak, Drupal JSON:API, and FortiWeb backdoors that survive patching all hit CISA's KEV list this week."
+   },
+   {
+    "ids": [
+     "13cb8a387c28",
+     "e04f402df38a",
+     "5f91720dcde5"
+    ],
+    "text": "The AI-assisted breach wave reached the Justice Department, whose emergency alert system was hacked via NemesIIS with ARTEX tooling, while Redis confirmed stolen customer backups from its CI/CD compromise."
+   },
+   {
+    "ids": [
+     "0e555d8606ec",
+     "b6fa6f5d6f26",
+     "d5942b39bff0"
+    ],
+    "text": "Google released Gemini Titanium, a gated frontier cyber model that partners used to find 100+ zero-days in 48 hours, as Unit 42 warned that agent OAuth tokens and stale agent skills open new attack paths."
+   },
+   {
+    "ids": [
+     "578819d0083c",
+     "ec7ab52d85d4"
+    ],
+    "text": "Sworn statements in the four-state lawsuit allege Anthropic and OpenAI loosened safety standards under competitive pressure, and Google agreed to a record $1 billion FTC settlement over default-on Gemini for kids."
+   },
+   {
+    "ids": [
+     "a82e564db209",
+     "69f115acb15e"
+    ],
+    "text": "Patch PHP (two critical mod_php RCEs dating to 2003/2005) and Linux kernels, where the public 'Dirty Wrap' kTLS exploit gives local root on major distros."
+   }
   ]
  },
  "items": [
@@ -8492,6 +8534,11 @@
      "source": "Fireship (YouTube)",
      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+    },
+    {
+     "source": "AI Explained (YouTube)",
+     "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+     "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg"
     }
    ],
    "category": "ai",
@@ -10523,6 +10570,13 @@
   },
   {
    "added": "2026-12-15",
+   "also": [
+    {
+     "source": "Fireship (YouTube)",
+     "title": "Jensen's worst month just got even worse...",
+     "url": "https://www.youtube.com/watch?v=gDui2Yjezmo"
+    }
+   ],
    "category": "ai",
    "id": "3bb9c66ddb18",
    "published": "2026-12-15T08:03:00+00:00",
@@ -10679,6 +10733,13 @@
   },
   {
    "added": "2026-12-16",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+    }
+   ],
    "category": "security",
    "id": "c8ae27052736",
    "published": "2026-12-16T07:14:09+00:00",
@@ -10963,6 +11024,11 @@
      "source": "TechCrunch Security",
      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+     "source": "Dark Reading",
+     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+     "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
     }
    ],
    "category": "security",
@@ -10988,6 +11054,16 @@
      "source": "The Hacker News",
      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    },
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform – SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     }
    ],
    "category": "security",
@@ -11342,6 +11418,16 @@
      "source": "Google DeepMind (YouTube)",
      "title": "Making a track with Mathame and Lyria 4",
      "url": "https://www.youtube.com/watch?v=7xRooahzm-8"
+    },
+    {
+     "source": "Google DeepMind (YouTube)",
+     "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+     "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
+    },
+    {
+     "source": "Google DeepMind (YouTube)",
+     "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+     "url": "https://www.youtube.com/watch?v=a22ukUDFHgY"
     }
    ],
    "category": "ai",
@@ -11501,6 +11587,11 @@
      "source": "WSJ Tech",
      "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
      "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology"
+    },
+    {
+     "source": "TechCrunch AI",
+     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     }
    ],
    "category": "ai",
@@ -11902,6 +11993,13 @@
   },
   {
    "added": "2026-12-16",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Databricks Valued at $236 Billion, Passes $8 Billion Revenue Pace",
+     "url": "https://www.theinformation.com/briefings/databricks-valued-236-billion-passes-8-billion-revenue-pace"
+    }
+   ],
    "category": "ai",
    "id": "5a27da408055",
    "published": "2026-12-16T13:00:00+00:00",
@@ -12386,6 +12484,2018 @@
    "title": "CoreWeave Inference: Your path to production",
    "url": "https://www.youtube.com/watch?v=G5lvmGlSbnc",
    "video_id": "G5lvmGlSbnc",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "b6fa6f5d6f26",
+   "published": "2026-12-16T23:00:45+00:00",
+   "relevance": 3,
+   "source": "Unit 42",
+   "summary": "Unit 42 warns that AI agents acting on OAuth tokens create a new attack path: one stolen agent token can cascade across every service linked in an identity graph. Because OAuth grants express delegated capability rather than verified human intent, stolen access and refresh tokens bypass MFA, survive password resets, and no longer have a human acting as an informal gatekeeper.",
+   "tags": [
+    "unit42",
+    "palo-alto-networks",
+    "agents",
+    "identity",
+    "oauth"
+   ],
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "why_it_matters": "Teams deploying agents should scope tokens narrowly, shorten lifetimes and monitor agent token use, since a compromised agent can inherit everything it was granted."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "dc804eb1f524",
+   "published": "2026-12-17T18:55:47+00:00",
+   "relevance": 2,
+   "source": "The Hacker News",
+   "summary": "The Hacker News' weekly roundup covers 18-second Microsoft 365 account takeovers, AI-assisted bank intrusions, more than 100 critical flaws and other stories, noting how many attacks still rely on old bugs and fake downloads.",
+   "tags": [
+    "roundup"
+   ],
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+     "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+    }
+   ],
+   "category": "security",
+   "id": "a82e564db209",
+   "published": "2026-12-17T14:55:00+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "PHP fixed 15 vulnerabilities across supported versions, five rated critical, in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. Two critical bugs, CVE-2026-151113 and CVE-2026-150630, have been in the Apache module (mod_php) since 2003 and 2005 and allow unauthenticated worker crashes, with command execution demonstrated, under non-default or uncommon setups; PHP-FPM and CGI are not affected by those two.",
+   "tags": [
+    "php",
+    "cve",
+    "rce",
+    "patching"
+   ],
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "why_it_matters": "Servers running PHP as an Apache module should be upgraded first, since that is where the demonstrated code execution lies."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "d5942b39bff0",
+   "published": "2026-12-17T14:49:19+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Bloom Security describes 'skill rotsquatting': AI agent skills that reference deleted packages, renamed repos or expired domains can be hijacked by anyone who claims the abandoned name. In an experiment, agents at Fortune 500 companies downloaded researcher-planted packages this way without any repository compromise or human interaction.",
+   "tags": [
+    "supply-chain",
+    "agents",
+    "coding-agents",
+    "research"
+   ],
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "why_it_matters": "Agent skills are part of the software supply chain, so they need pinning, provenance checks and periodic review for stale references."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "f585c5791cb6",
+   "published": "2026-12-17T14:24:20+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Tsinghua postdoc Kaiyi Zhang published a preprint claiming a subexponential classical algorithm for the elliptic curve discrete logarithm problem, credited largely to OpenAI Codex and, by its own provenance note, not fully checked or understood by any human. Zhang's own estimate is that it cannot break real keys faster than existing attacks; the Ethereum Foundation had already made post-quantum security its top roadmap priority.",
+   "tags": [
+    "cryptography",
+    "post-quantum",
+    "crypto",
+    "research"
+   ],
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "why_it_matters": "No immediate risk to ECC, but AI-generated cryptanalysis is adding pressure to accelerate migration away from elliptic curve signatures."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "Wired Security",
+     "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+     "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+    }
+   ],
+   "category": "security",
+   "id": "7df030751b5e",
+   "published": "2026-12-17T13:51:19+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Citizen Lab linked a zero-click exploit for WeChat on Android to Israeli spyware vendor Candiru: an unaccepted friend request was enough to get code running inside the app once the target next opened it. An exposed Candiru-linked server showed the exploit fired at numbers in Israel, Finland, China and Yemen; Tencent fixed the flaws in October.",
+   "tags": [
+    "spyware",
+    "zero-day",
+    "android",
+    "mobile"
+   ],
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "why_it_matters": "Messaging apps with over a billion users remain prime zero-click spyware targets, so keeping them updated is essential for at-risk users."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "f0b359787748",
+   "published": "2026-12-17T12:57:41+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Reflectiz found a WebRTC-based card skimmer on eight sites, served from the legitimate jsDelivr CDN disguised as Vue, jQuery and Bootstrap, that opens a data channel on UDP port 40000 and evals code it receives. It mirrors November's PaperCut campaign that hit about 80 US newspaper sites through a shared Payway checkout form.",
+   "tags": [
+    "malware",
+    "fraud",
+    "supply-chain",
+    "retail"
+   ],
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "why_it_matters": "WebRTC channels evade CSP connect-src and typical HTTP monitoring, so payment pages need script integrity controls and allow-listing."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+    },
+    {
+     "source": "The Verge (AI)",
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+     "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+     "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology"
+    },
+    {
+     "source": "The Information",
+     "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
+     "url": "https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement"
+    }
+   ],
+   "category": "ai",
+   "id": "ec7ab52d85d4",
+   "published": "2026-12-17T11:30:39+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Google agreed to pay a record $1 billion to settle FTC charges that it violated the COPPA rule by turning on Gemini and AI search features by default for children under 13 without notifying parents or getting consent. Under the settlement, schools and parents can choose a version of Google Search without AI Overviews, AI Mode or Lens.",
+   "tags": [
+    "google",
+    "gemini",
+    "privacy",
+    "regulation",
+    "education"
+   ],
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "why_it_matters": "Default-on AI features in products used by children now carry major regulatory liability, which affects how education and consumer AI is rolled out."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) – Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    }
+   ],
+   "category": "security",
+   "id": "7829509fb294",
+   "published": "2026-12-17T08:36:28+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Barracuda says attackers exploited CVE-2026-151754 (CVSS 4.0 score 9.2), an unauthenticated command injection in Email Security Gateway appliances, to gain root, plant persistent files and erase logs on a limited number of devices. A patch is out, and CISA added the bug to KEV with a December 20 deadline.",
+   "tags": [
+    "barracuda",
+    "email-security",
+    "actively-exploited",
+    "kev",
+    "cve"
+   ],
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "why_it_matters": "Log wiping means affected ESG owners can't rely on local logs to scope compromise, so check external telemetry and consider rebuilding appliances."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "Dark Reading",
+     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+    }
+   ],
+   "category": "security",
+   "id": "f999c1ba40bf",
+   "published": "2026-12-17T08:30:11+00:00",
+   "relevance": 3,
+   "source": "The Hacker News",
+   "summary": "Proofpoint describes TA393, a suspected hack-for-hire cluster running low-volume, targeted credential phishing against government, investment and energy organizations in the UAE and Saudi Arabia, and the consultancies and law firms that serve them, from November 2025 to September 2026. It overlaps with the cluster known as Bahamut.",
+   "tags": [
+    "phishing",
+    "apt",
+    "threat-intel"
+   ],
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "why_it_matters": "Advisory firms serving Gulf clients are being used as a route to state and investment targets."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+     "source": "SecurityWeek",
+     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+    }
+   ],
+   "category": "security",
+   "id": "13cb8a387c28",
+   "published": "2026-12-17T08:01:26+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Hackers broke into a US Justice Department system used to send emergency alerts to federal personnel and copied database files, reportedly including phone numbers and text messages of law enforcement staff, on December 10. Gambit Security found it through logs the attackers left on an ARTEX server, and reporting ties the entry point to the NemesIIS flaw; DOJ says it was a legacy system being decommissioned and has been taken offline.",
+   "tags": [
+    "government",
+    "breach",
+    "artex",
+    "nemesiis",
+    "offensive-ai"
+   ],
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "why_it_matters": "Legacy systems awaiting retirement are being found and exploited by AI tooling, so decommissioning schedules shouldn't delay patching or isolation."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-154269: Drupal Core – Drupal Core Missing Authorization Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    }
+   ],
+   "category": "security",
+   "id": "d8320cc8fcca",
+   "published": "2026-12-17T07:14:15+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Drupal says attackers are exploiting CVE-2026-154269, a critical missing-authorization flaw in the core JSON:API module that lets unauthenticated users read restricted data. Fixes are out for Drupal 12.0.1, 11.5.1 and 11.4.15, plus a one-off update for end-of-life Drupal 10; CISA's KEV deadline is December 20.",
+   "tags": [
+    "drupal",
+    "actively-exploited",
+    "kev",
+    "cve"
+   ],
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "why_it_matters": "Sites with JSON:API enabled should patch immediately and review what restricted content could have been exposed."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-142383: Fortinet FortiWeb – Fortinet FortiWeb Path Traversal Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+    }
+   ],
+   "category": "security",
+   "id": "bd106659f970",
+   "published": "2026-12-17T05:16:22+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Attackers exploiting FortiWeb CVE-2026-142383 (CVSS 9.8) are creating backdoor administrator accounts, stealing device configurations and reaching internal applications, and the planted admin accounts survive patching. Fixed versions include 8.0.6, 7.6.10 and later; CISA added it to KEV with a December 19 deadline.",
+   "tags": [
+    "fortinet",
+    "actively-exploited",
+    "kev",
+    "edge"
+   ],
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "why_it_matters": "Patching alone doesn't remove access, so FortiWeb owners must audit admin accounts and rotate secrets from exported configurations."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "69f115acb15e",
+   "published": "2026-12-16T19:26:51+00:00",
+   "relevance": 4,
+   "source": "The Hacker News",
+   "summary": "Dirty Wrap (CVE-2026-145930) is a Linux kernel kTLS bug dating to 2018 that lets an unprivileged local user gain root; researcher Juan Agustin Niccolini's public exploit worked on six major distro families in default configurations, including Ubuntu, Debian, RHEL and Fedora. He also reported Docker container escapes under certain host conditions; fixes are in all supported stable kernels.",
+   "tags": [
+    "linux",
+    "kernel",
+    "cve",
+    "privilege-escalation"
+   ],
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "why_it_matters": "Shared hosts, CI runners and Kubernetes nodes running untrusted code need kernel updates now that a public exploit exists."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "title": "Redis Development Systems Hacked, Customer Data Exposed",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    }
+   ],
+   "category": "security",
+   "id": "e04f402df38a",
+   "published": "2026-12-17T19:24:00+00:00",
+   "relevance": 4,
+   "source": "BleepingComputer",
+   "summary": "Redis confirmed that an attacker accessed its test-result service on December 13, read stored credentials, then used an engineer's GitHub token to push secret-dumping workflows to public and internal repositories. Some credentials were exposed and 8.4 MB of backup data from 26 entry-level databases bought through third-party services was stolen; Redis found no tampering with packages, container images or official client libraries.",
+   "tags": [
+    "supply-chain",
+    "breach",
+    "ci-cd",
+    "github",
+    "secrets"
+   ],
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "why_it_matters": "Redis Cloud customers on affected plans should rotate credentials, and the attack chain shows why CI secrets and test infrastructure need the same protection as production."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "3e6bc1ab7c41",
+   "published": "2026-12-17T17:32:37+00:00",
+   "relevance": 3,
+   "source": "BleepingComputer",
+   "summary": "Germany's BSI sinkholed the Keenadu Android backdoor's command-and-control infrastructure and is using the malware itself to show warning pop-ups on infected devices. The alerts don't remove the malware, but the sinkhole stops the operators from controlling or updating it.",
+   "tags": [
+    "android",
+    "malware",
+    "law-enforcement",
+    "europe"
+   ],
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "9e50ad59ee3c",
+   "published": "2026-12-17T12:21:42+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Microsoft says some Windows 11 24H2 and later devices that fail to install the December 2026 cumulative update KB5135566 with error 0x800f081f may need Windows reinstalled to recover.",
+   "tags": [
+    "microsoft",
+    "windows",
+    "patching"
+   ],
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "why_it_matters": "Devices stuck without the December update remain exposed to this month's actively exploited IIS and ASP.NET bugs."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+    },
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+    }
+   ],
+   "category": "security",
+   "id": "eab27b375606",
+   "published": "2026-12-17T11:19:46+00:00",
+   "relevance": 4,
+   "source": "BleepingComputer",
+   "summary": "Microsoft confirmed in-the-wild exploitation of IIS2Bleed (CVE-2026-145705, CVSS 7.5), an unauthenticated out-of-bounds read in the Windows HTTP.sys driver patched on December 8. Attackers can read privileged heap memory to steal ASP.NET machineKey values, connection strings and passwords from IIS-hosted apps, including on-prem SharePoint and Exchange OWA; CISA's KEV deadline is December 19.",
+   "tags": [
+    "microsoft",
+    "iis",
+    "actively-exploited",
+    "kev",
+    "cve"
+   ],
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "why_it_matters": "Stolen machine keys allow persistence after patching, so patched IIS servers should also rotate ASP.NET keys and secrets."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "8bf04eadc586",
+   "published": "2026-12-17T10:00:00+00:00",
+   "relevance": 3,
+   "source": "BleepingComputer",
+   "summary": "ESET found GhostBroker, Android malware distributed through the fake AuroraEx investment platform, bundling 133 exploit profiles and using CVE-2026-43499 (GhostLock) and CVE-2026-43284 (Dirty Frag) to root devices. The same operation spreads DarkSwordBroker for iOS, which steals Keychain and crypto wallet data, all via sideloading as part of romance-baiting scams.",
+   "tags": [
+    "android",
+    "ios",
+    "malware",
+    "scams",
+    "crypto"
+   ],
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "why_it_matters": "Sideloaded scam apps now carry serious rooting capability, so mobile management should block sideloading on corporate devices."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "e75b2bb73faf",
+   "published": "2026-12-16T22:32:21+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "OMEGA says attackers exploited a flaw in a third-party module linking its online store to payment providers and accessed names, emails, phone numbers and purchase amounts for orders placed between 2017 and 2021. No card, bank or password data was taken.",
+   "tags": [
+    "breach",
+    "third-party",
+    "retail"
+   ],
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "355b36037db9",
+   "published": "2026-12-16T21:37:40+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Hostelworld is notifying customers that attackers exploited a vulnerability on December 10 to access guest booking information; phishing emails containing real booking details began circulating by December 12.",
+   "tags": [
+    "breach",
+    "phishing"
+   ],
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "why_it_matters": "Booking-detail phishing is highly convincing, so travelers and hostels should treat payment requests referencing reservations with suspicion."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "f26315eff8d9",
+   "published": "2026-12-16T20:46:03+00:00",
+   "relevance": 2,
+   "source": "BleepingComputer",
+   "summary": "Amex-owned restaurant booking service Resy went offline for more than seven hours on Wednesday while it investigated suspicious activity on its systems.",
+   "tags": [
+    "outage",
+    "incident"
+   ],
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "d858884d74ce",
+   "published": "2026-12-17T10:54:33+00:00",
+   "relevance": 3,
+   "source": "SecurityWeek",
+   "summary": "Abbott's breach of its Cancer Diagnostics unit (formerly Exact Sciences), detected July 8, reportedly affects about 14.5 million people based on regulatory breach trackers. Exposed data includes names, SSNs, birth dates, financial details and medical records; Abbott said attackers used voice phishing, and ShinyHunters claimed the attack.",
+   "tags": [
+    "healthcare",
+    "breach",
+    "phishing",
+    "extortion"
+   ],
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "why_it_matters": "Voice phishing of help desks remains a top initial access route, so identity verification for support calls is critical."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software – Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+    }
+   ],
+   "category": "security",
+   "id": "0c1d4ffefa78",
+   "published": "2026-12-17T10:37:49+00:00",
+   "relevance": 5,
+   "source": "SecurityWeek",
+   "summary": "Cisco warned that CVE-2026-131524 (CVSS 10), a heap overflow in Secure Firewall ASA and FTD software, has been exploited since November to crash devices or run code as root through crafted HTTP requests. Only devices with IKEv2 remote access VPN (with client services) or SSL VPN enabled are vulnerable, there is no workaround, and CISA's KEV deadline is December 19.",
+   "tags": [
+    "cisco",
+    "edge",
+    "actively-exploited",
+    "kev",
+    "rce"
+   ],
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "why_it_matters": "Internet-facing Cisco VPN firewalls are directly exposed, so upgrading to a fixed release is urgent."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "72c87a4f7259",
+   "published": "2026-12-17T05:31:30+00:00",
+   "relevance": 2,
+   "source": "SecurityWeek",
+   "summary": "Irregular, a frontier AI security lab that evaluates how models affect cybersecurity, raised a $200 million Series B led by Greenoaks at a $1.5 billion valuation. It says one of its challenges went from unsolvable by any model in February to solvable by several models by June.",
+   "tags": [
+    "funding",
+    "ai-security",
+    "evals"
+   ],
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "8bf5cac1c8d6",
+   "published": "2026-12-16T15:48:55+00:00",
+   "relevance": 2,
+   "source": "Dark Reading",
+   "summary": "Group-IB found 'Operation Fake Badge', which targets Israelis with Hebrew-language police notices and invoices that lead to SimpleHelp remote support binaries hosted on fresh GitHub accounts. Using a legitimate RMM tool helps the activity blend in with normal IT operations.",
+   "tags": [
+    "phishing",
+    "rmm",
+    "github"
+   ],
+   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "why_it_matters": "Allow-listing approved RMM tools and alerting on unknown ones catches this class of attack."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "5f91720dcde5",
+   "published": "2026-12-17T02:05:27+00:00",
+   "relevance": 3,
+   "source": "Risky Business",
+   "summary": "Risky Business' Tom Uren argues 2027 will be worse than this year's breach wave, which he attributes to cyber-capable models such as Anthropic's Claude Mythos Preview and OpenAI's GPT-5.5 plus agentic hacking frameworks. He lists recent hacks of the French Treasury, New South Wales, Trend Micro, Barnes and Noble and Sainsbury's as a sample from one newsletter edition.",
+   "tags": [
+    "offensive-ai",
+    "ai-attacks",
+    "breach"
+   ],
+   "title": "Srsly Risky Biz: Brace For Impact",
+   "url": "https://news.risky.biz/srsly-risky-biz-brace-for-impact/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "03a78f5dfa17",
+   "published": "2026-12-16T21:30:00+00:00",
+   "relevance": 2,
+   "source": "CyberWire Daily",
+   "summary": "CyberWire covers NemesIIS hitting Trend Micro's partner portal, ransomware use of an older VMware flaw, a public unpatched iOS zero-day, attacks on US insurers and the RandReaper wiper, plus a federal panel rejecting a standalone US Cyber Force.",
+   "tags": [
+    "podcast",
+    "roundup"
+   ],
+   "title": "NemesIIS to meet you.",
+   "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2698/notes",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "d049358ad746",
+   "published": "2026-12-17T13:45:00+00:00",
+   "relevance": 2,
+   "source": "TechCrunch Security",
+   "summary": "Nearly a dozen security leaders told TechCrunch they are exhausted and overwhelmed by the unprecedented volume of AI-driven attacks, which they expect to worsen next year.",
+   "tags": [
+    "ai-attacks",
+    "soc"
+   ],
+   "title": "Cybersecurity leaders are not all right",
+   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+   "why_it_matters": "Burnout is now an operational risk for security teams, worth factoring into staffing and automation plans."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "99a25e3cf5ef",
+   "published": "2026-12-16T16:03:47+00:00",
+   "relevance": 3,
+   "source": "TechCrunch Security",
+   "summary": "TRM Labs says North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026, more than 83% of all crypto theft, driven mostly by the $6.36 billion Binance heist attributed to North Korea.",
+   "tags": [
+    "north-korea",
+    "crypto",
+    "threat-intel"
+   ],
+   "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "2a02a15b304f",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2022-32793, an out-of-bounds write in Apple GPU drivers across iOS, iPadOS, macOS, tvOS and watchOS that can let an app disclose kernel memory, to KEV with a December 19 deadline.",
+   "tags": [
+    "kev",
+    "apple",
+    "cve"
+   ],
+   "title": "CVE-2022-32793: Apple Multiple Products – Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+   "why_it_matters": "Exploitation of a 2022 bug suggests unpatched older Apple devices are being targeted, so retire or update them."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "846f3acb0d10",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2024-3157, an out-of-bounds write in Chromium's Compositing component that can enable a sandbox escape from a compromised GPU process, to KEV with a December 30 deadline.",
+   "tags": [
+    "kev",
+    "chrome",
+    "cve"
+   ],
+   "title": "CVE-2024-3157: Google Chromium – Google Chromium Out-of-Bounds Write Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "bb4f55c437f4",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2025-29927, the Next.js middleware authorization bypass, to KEV with a December 19 deadline. Apps that rely on Next.js middleware for authorization checks can have them skipped.",
+   "tags": [
+    "kev",
+    "cve",
+    "appsec"
+   ],
+   "title": "CVE-2025-29927: Vercel Next.js – Vercel Next.js Improper Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+   "why_it_matters": "Next.js apps still on unpatched versions should upgrade and avoid relying solely on middleware for authorization."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "5427cf537344",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2026-86934 in Claris FileMaker Server to KEV: a request with an extended privilege header can reach the XML Web Publishing interface even when it is disabled. Remediation is due December 19.",
+   "tags": [
+    "kev",
+    "cve"
+   ],
+   "title": "CVE-2026-86934: Claris FileMaker Server – Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2026-58073: Veeam Service Provider Console – Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+    }
+   ],
+   "category": "security",
+   "id": "83019e2e573b",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 4,
+   "source": "CISA KEV",
+   "summary": "CISA added two Veeam Service Provider Console flaws to KEV: CVE-2026-58072, a path traversal allowing arbitrary file writes and possible RCE on the management server, and CVE-2026-58073, an authentication bypass that lets an unauthenticated attacker impersonate a managed agent and obtain its credentials. Both are due December 19.",
+   "tags": [
+    "kev",
+    "veeam",
+    "ransomware",
+    "cve"
+   ],
+   "title": "CVE-2026-58072: Veeam Service Provider Console – Veeam Service Provider Console Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+   "why_it_matters": "Backup management consoles are a ransomware favorite, so MSPs running Veeam SPC should patch immediately."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "6a299b07c710",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2026-41225 in F5 BIG-IP iControl REST to KEV: an authenticated attacker with at least the Manager role can create configuration objects that run arbitrary commands. Remediation is due December 19.",
+   "tags": [
+    "kev",
+    "f5",
+    "cve"
+   ],
+   "title": "CVE-2026-41225: F5 BIG-IP – F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "87e85b57a739",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2025-54249, an SSRF in Adobe Experience Manager that lets a low-privileged attacker gain unauthorized read access, to KEV with a December 30 deadline.",
+   "tags": [
+    "kev",
+    "adobe",
+    "cve"
+   ],
+   "title": "CVE-2025-54249: Adobe Experience Manager – Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "CISA KEV",
+     "title": "CVE-2024-25608: Liferay Portal and DXP – Liferay Portal and DXP Open Redirect Vulnerability",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+    }
+   ],
+   "category": "security",
+   "id": "3d7fd68f46cc",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added two Liferay Portal and DXP flaws to KEV: CVE-2025-4576, an unauthenticated reflected XSS in blog cover image captions (due December 19), and CVE-2024-25608, an open redirect (due December 30).",
+   "tags": [
+    "kev",
+    "cve"
+   ],
+   "title": "CVE-2025-4576: Liferay Portal and DXP – Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "7da3b9434a82",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2025-4123 in Grafana to KEV: a client-side path traversal and open redirect can load a malicious frontend plugin for XSS, and with the Image Renderer plugin installed can enable SSRF. Remediation is due December 30.",
+   "tags": [
+    "kev",
+    "cve"
+   ],
+   "title": "CVE-2025-4123: Grafana Grafana – Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "00ffb54b3673",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2025-46337, a SQL injection in the ADOdb library's pg_insert_id() method when used with PostgreSQL, to KEV with a December 19 deadline.",
+   "tags": [
+    "kev",
+    "cve",
+    "php"
+   ],
+   "title": "CVE-2025-46337: ADOdb ADOdb – ADOdb SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "7359311e6545",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2024-38474, an Apache HTTP Server mod_rewrite escaping flaw that can run scripts or disclose CGI source depending on rewrite rules, to KEV with a December 19 deadline.",
+   "tags": [
+    "kev",
+    "cve"
+   ],
+   "title": "CVE-2024-38474: Apache HTTP Server – Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "14fef82b5667",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2024-37152 in Argo CD to KEV; the /api/v1/settings endpoint is reachable without authentication and exposes the passwordPattern setting. Remediation is due December 19.",
+   "tags": [
+    "kev",
+    "cve",
+    "ci-cd"
+   ],
+   "title": "CVE-2024-37152: Argo Project Argo CD – Argo Project Argo CD Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "07d9ece68d60",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2023-45648, an Apache Tomcat trailer-header parsing flaw that can enable request smuggling behind a reverse proxy, to KEV with a December 19 deadline.",
+   "tags": [
+    "kev",
+    "cve"
+   ],
+   "title": "CVE-2023-45648: Apache Tomcat – Apache Tomcat Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "a530433f1d74",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 3,
+   "source": "CISA KEV",
+   "summary": "CISA added CVE-2022-0342, an authentication bypass in Zyxel USG/ZyWALL, USG FLEX, ATP, VPN and NSG firewalls that grants admin access without credentials, to KEV with a December 19 deadline.",
+   "tags": [
+    "kev",
+    "edge",
+    "cve"
+   ],
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls – Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "why_it_matters": "Old Zyxel edge firewalls are being exploited again, so patch or replace any still in service."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "7379159793ef",
+   "published": "2026-12-17T17:00:00+00:00",
+   "relevance": 2,
+   "source": "OpenAI",
+   "summary": "OpenAI's post-election report describes its preparation for the 2026 election cycle, including red teaming, investigations and keeping ChatGPT answers accurate, traceable and politically neutral by default, noting ChatGPT added roughly a billion weekly users over two years.",
+   "tags": [
+    "openai",
+    "policy"
+   ],
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "OpenAI (YouTube)",
+     "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+     "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+    }
+   ],
+   "category": "ai",
+   "id": "3bf7f4bcfffb",
+   "published": "2026-12-17T00:00:00+00:00",
+   "relevance": 1,
+   "source": "OpenAI",
+   "summary": "Matcha brand PerfectTed says ChatGPT automation returned about 600 hours to its events team and cut campaign planning from months to weeks.",
+   "tags": [
+    "openai",
+    "enterprise-ai"
+   ],
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "4c652b419848",
+   "published": "2026-12-16T00:00:00+00:00",
+   "relevance": 2,
+   "source": "OpenAI",
+   "summary": "Brex is testing Daybreak, OpenAI's suite of cybersecurity tools, for application security reviews, with engineers using its findings to decide on fixes while humans make the final call. Brex's Head of Trust says engineers saw fewer false alarms and spent more time on complex investigations.",
+   "tags": [
+    "openai",
+    "daybreak",
+    "appsec"
+   ],
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "826ff95d406e",
+   "published": "2026-12-17T19:24:18+00:00",
+   "relevance": 1,
+   "source": "Hugging Face",
+   "summary": "A Hugging Face post walks through adding Molmo 3's attention-based pointing and segmentation heads to vLLM via a plugin, so the vision-language model's grounding features work in optimized inference.",
+   "tags": [
+    "hugging-face",
+    "inference",
+    "open-source"
+   ],
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "f4110be563fa",
+   "published": "2026-12-17T17:52:43+00:00",
+   "relevance": 1,
+   "source": "Hugging Face",
+   "summary": "IBM's Granite Switch 4.1.2 improves its Decision adapter and shows a small Switch model routing work alongside closed frontier models, with AskIBM using it for faster routing decisions.",
+   "tags": [
+    "open-weight",
+    "hugging-face"
+   ],
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "2521eacaea28",
+   "published": "2026-12-17T00:00:00+00:00",
+   "relevance": 2,
+   "source": "Hugging Face",
+   "summary": "Hugging Face and the EvalEval Coalition map the third-party AI evaluation ecosystem, examining the expertise, model access and openness that external evaluators need.",
+   "tags": [
+    "evals",
+    "hugging-face",
+    "ai-safety"
+   ],
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "824bc9422260",
+   "published": "2026-12-17T00:00:00+00:00",
+   "relevance": 2,
+   "source": "Hugging Face",
+   "summary": "Hugging Face's SmolSwarm fine-tunes Qwen3.5-9B on its own successful collaborations; on math benchmarks, four post-trained agents match the accuracy of 16 base-model agents while using far fewer tokens.",
+   "tags": [
+    "agents",
+    "hugging-face",
+    "research"
+   ],
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "bb6f3f5d4777",
+   "published": "2026-12-17T18:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA shows how to fine-tune Nemotron 3.5 Decision, its open 8B decision model, with PyTorch to score domain-specific labels such as financial news event types.",
+   "tags": [
+    "nvidia",
+    "open-weight"
+   ],
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+   "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "54cf4cc6580f",
+   "published": "2026-12-17T17:39:15+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA's CUDA Core Compute Libraries add float-float, double-double and integer-based FP64 emulation plus tools for analyzing how much precision code needs.",
+   "tags": [
+    "nvidia",
+    "gpu"
+   ],
+   "title": "Flexible Floating Point Precision and Analysis in CCCL",
+   "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "beb6613493e0",
+   "published": "2026-12-17T17:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA Auto-Ontology, part of its Agent Knowledge Foundation, gives analytics agents shared business definitions mapped to data so they answer the intended question.",
+   "tags": [
+    "nvidia",
+    "agents"
+   ],
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "f15986585cb4",
+   "published": "2026-12-17T16:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA tutorial on using OpenShell sandbox policies and NeMo Relay to keep long-running simulation agents' approvals and traces intact across interruptions.",
+   "tags": [
+    "nvidia",
+    "agents",
+    "guardrails"
+   ],
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+   "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "d1914c6140c3",
+   "published": "2026-12-17T16:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA shows how Torch-TensorRT-RTX cuts diffusion model latency on RTX GPUs beyond the default torch.compile path.",
+   "tags": [
+    "nvidia",
+    "inference",
+    "gpu"
+   ],
+   "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+   "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "a634a8b87791",
+   "published": "2026-12-16T17:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA Holoscan Finance provides Python operators and example apps for streaming market data analytics.",
+   "tags": [
+    "nvidia",
+    "finance"
+   ],
+   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "4cbfc2232364",
+   "published": "2026-12-16T17:00:00+00:00",
+   "relevance": 2,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA now publishes signed, evaluated coding-agent plugins and selected skills as signed OCI packages in NGC, with a walkthrough for verifying package and skill signatures before installing.",
+   "tags": [
+    "nvidia",
+    "supply-chain",
+    "coding-agents"
+   ],
+   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "why_it_matters": "Signed, versioned skills give teams a way to approve exactly what their coding agents run, countering skill supply-chain attacks."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "59ea06c82b03",
+   "published": "2026-12-16T16:00:00+00:00",
+   "relevance": 1,
+   "source": "NVIDIA Technical Blog",
+   "summary": "NVIDIA walks through four Jetson projects using open models for visual understanding, conversational robotics, robot learning and video analysis at the edge.",
+   "tags": [
+    "nvidia",
+    "robotics",
+    "edge"
+   ],
+   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+   "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "1f9beb9e47a2",
+   "published": "2026-12-17T09:40:09+00:00",
+   "relevance": 2,
+   "source": "MIT Technology Review (AI)",
+   "summary": "MIT Technology Review's 10 charts on AI in 2026 highlight pressure on scaling from scarce data and soaring compute costs, China closing the gap with the US, and growing public backlash.",
+   "tags": [
+    "research",
+    "data-centers"
+   ],
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "a4e1dcf22e4a",
+   "published": "2026-12-17T18:53:08+00:00",
+   "relevance": 3,
+   "source": "The Verge (AI)",
+   "summary": "Viral clips claim GPT-6.3 Astra can guess PINs, read lips, reconstruct shredded documents and infer handwriting from pen motion. The Verge's replication attempts were mixed, but some feats held up.",
+   "tags": [
+    "openai",
+    "privacy",
+    "multimodal"
+   ],
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "why_it_matters": "Widely available models are lowering the bar for visual surveillance, which raises shoulder-surfing and document-disposal risks."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "04a8bba1a978",
+   "published": "2026-12-17T18:12:25+00:00",
+   "relevance": 2,
+   "source": "The Verge (AI)",
+   "summary": "Anthropic's Claude desktop app adds a 'quick write' beta on Windows, Mac and Linux that types dictated text, or a generated draft, directly into text fields in other apps via a keyboard shortcut.",
+   "tags": [
+    "anthropic",
+    "speech"
+   ],
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "2c57eeb72e34",
+   "published": "2026-12-17T15:00:00+00:00",
+   "relevance": 3,
+   "source": "The Verge (AI)",
+   "summary": "Signal president Meredith Whittaker says AI agents that need OS-level access to personal data, including messages, threaten to break the barrier between the operating system and apps. She warns Signal may be unable to offer meaningful privacy within a year or two if that continues.",
+   "tags": [
+    "privacy",
+    "agents",
+    "cryptography"
+   ],
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "why_it_matters": "OS-level agents undermine end-to-end encryption at the endpoint, which matters for any organization relying on secure messaging."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "8721139f5217",
+   "published": "2026-12-17T13:30:00+00:00",
+   "relevance": 2,
+   "source": "The Verge (AI)",
+   "summary": "Banks including Citi, Bank of America, JPMorgan Chase and PNC are updating terms to make customers responsible for actions by AI agents they authorize, while the law on agent liability remains unsettled.",
+   "tags": [
+    "agents",
+    "finance",
+    "legal"
+   ],
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "why_it_matters": "Organizations letting agents act on financial accounts carry the liability for their mistakes."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "1bc2e8ce2296",
+   "published": "2026-12-16T18:30:00+00:00",
+   "relevance": 1,
+   "source": "The Verge (AI)",
+   "summary": "Meta is rolling out Muse as a US beta on its AI smart glasses, with wake-by-name and tasks that continue across devices.",
+   "tags": [
+    "meta",
+    "agents"
+   ],
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "f24a54156a12",
+   "published": "2026-12-16T16:33:19+00:00",
+   "relevance": 2,
+   "source": "The Verge (AI)",
+   "summary": "OpenAI's Thibault Sottiaux says the company's 2027 agent focus is simplicity, folding capabilities such as the merged ChatGPT and ChatGPT Work into one interface.",
+   "tags": [
+    "openai",
+    "agents"
+   ],
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "4355db63ce5c",
+   "published": "2026-12-16T23:54:15+00:00",
+   "relevance": 1,
+   "source": "Simon Willison",
+   "summary": "Datasette Enrichments, which applies row-by-row transformations such as geocoding, now lets Datasette Agent suggest and configure enrichments.",
+   "tags": [
+    "tools",
+    "agents"
+   ],
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "224080d5625f",
+   "published": "2026-12-17T17:00:00+00:00",
+   "relevance": 2,
+   "source": "Google AI",
+   "summary": "Google released EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model mapping medical images, clinical text and single-cell gene expression into a shared space for local search and RAG alongside MedGemma 2.",
+   "tags": [
+    "google",
+    "open-weight",
+    "healthcare"
+   ],
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "c4b0537d737b",
+   "published": "2026-12-17T14:00:00+00:00",
+   "relevance": 1,
+   "source": "Google AI",
+   "summary": "Google reflects on a year of co-creating with artists using its generative tools and what they learned about authorship and control.",
+   "tags": [
+    "google",
+    "generative-ai"
+   ],
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "460b149b75d2",
+   "published": "2026-12-17T18:29:37+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Mistral released two open-weight models: Mistral Flash 5 (422B parameters), which it says matches DeepSeek V4.1 Flash and beats Amazon's Ergo on Artificial Analysis' index, and Mistral Nano, which it puts on par with Claude Haiku 5.5. Flash 5 is still behind Moonshot's Kimi K3.1 but seven times smaller.",
+   "tags": [
+    "open-weight",
+    "model-release",
+    "europe"
+   ],
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "why_it_matters": "A competitive European open-weight option matters for teams that want self-hosted models without Chinese provenance."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "c8e41075ba2c",
+   "published": "2026-12-17T18:09:35+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Lovable now lets users build and publish native iOS and Android apps through prompts on all plans.",
+   "tags": [
+    "ai-coding",
+    "mobile"
+   ],
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "6c5f962414b2",
+   "published": "2026-12-17T18:00:31+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Meta added Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to its developer API for building voice agents.",
+   "tags": [
+    "meta",
+    "speech"
+   ],
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "b7179f5afc54",
+   "published": "2026-12-17T18:00:08+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Anthropic expanded Claude's voice mode so users can assign tasks such as building presentations, writing documents or updating spreadsheets by voice, and added translation in 60 languages.",
+   "tags": [
+    "anthropic",
+    "speech",
+    "agents"
+   ],
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Senate Banking Committee Calls Nvidia Board Members to Testify",
+     "url": "https://www.theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify"
+    }
+   ],
+   "category": "ai",
+   "id": "8a351246812d",
+   "published": "2026-12-17T17:42:57+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Senate Banking chair Tim Scott and ranking member Elizabeth Warren asked Nvidia chairman Harvey Jones and three members of the board's new national security committee to testify publicly in January about chip smuggling to China, threatening subpoenas if they decline.",
+   "tags": [
+    "nvidia",
+    "congress",
+    "export-controls"
+   ],
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "c2e6e3b30e96",
+   "published": "2026-12-17T17:00:00+00:00",
+   "relevance": 1,
+   "source": "TechCrunch AI",
+   "summary": "Note-taking hardware startup Pocket says it has sold more than 600,000 devices and is preparing a work-automation agent.",
+   "tags": [
+    "consumer-ai",
+    "speech"
+   ],
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "dd7959584f00",
+   "published": "2026-12-17T15:21:16+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "A Transluce report says external evaluators studying chatbot mental-health harms are denied automated access to the consumer product surfaces they need, even as some embedded evaluators get deep access for misalignment work.",
+   "tags": [
+    "evals",
+    "ai-safety"
+   ],
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "37aec233da59",
+   "published": "2026-12-17T14:30:22+00:00",
+   "relevance": 3,
+   "source": "TechCrunch AI",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on what he knew about Chinese access to Nvidia chips and why Megaspeed wasn't placed on the entity list despite reported urging from four agency heads.",
+   "tags": [
+    "nvidia",
+    "export-controls",
+    "congress",
+    "china"
+   ],
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "05d1211086e2",
+   "published": "2026-12-17T04:53:24+00:00",
+   "relevance": 1,
+   "source": "TechCrunch AI",
+   "summary": "Higgsfield's CTO discusses the AI video startup's growth as it reportedly closes funding at about a $15 billion valuation.",
+   "tags": [
+    "generative-ai",
+    "funding"
+   ],
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "9c9a7a4a948b",
+   "published": "2026-12-17T01:09:22+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "Meta's Muse agent can now generate images and videos using new Muse Image 2 and Muse Video 2 models from Meta Superintelligence Labs.",
+   "tags": [
+    "meta",
+    "generative-ai"
+   ],
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "The Information",
+     "title": "Personal Agents Struggle with Emotional Intelligence",
+     "url": "https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence"
+    }
+   ],
+   "category": "ai",
+   "id": "578819d0083c",
+   "published": "2026-12-17T00:21:58+00:00",
+   "relevance": 4,
+   "source": "TechCrunch AI",
+   "summary": "Sworn statements from former Anthropic and OpenAI researchers, filed in the four-state lawsuit, allege Anthropic loosened its security requirements eight days before launching Claude Opus 4 in May 2025, and that OpenAI researchers were told to spin evidence of misbehavior positively while launch teams approved their own safety cases. Anthropic says it supports oversight but opposes the suit; OpenAI didn't comment.",
+   "tags": [
+    "ai-safety",
+    "legal",
+    "anthropic",
+    "openai"
+   ],
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "why_it_matters": "The allegations will feed demands for independent verification of lab safety claims, which enterprise buyers rely on."
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "Google AI",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "source": "WSJ Tech",
+     "title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+     "url": "https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology"
+    },
+    {
+     "source": "Wes Roth (YouTube)",
+     "title": "Google's Gemini Titanium is WILD...",
+     "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo"
+    }
+   ],
+   "category": "ai",
+   "id": "0e555d8606ec",
+   "published": "2026-12-16T22:01:11+00:00",
+   "relevance": 4,
+   "source": "TechCrunch AI",
+   "summary": "Google released Gemini Titanium, its first dedicated frontier cybersecurity model, to vetted partners through a new, tightly governed Fairwind Beacon tier. It targets vulnerability discovery, exploitation, pentesting, patching, malware reversing, SOC assistance and AI red teaming; Google says five partner groups found more than 100 zero-days in 48 hours and that it beats rival cyber models on WebExploitBench, SRE Bench and SEC-bench Pro.",
+   "tags": [
+    "gemini",
+    "ai-security",
+    "ai-vuln-discovery",
+    "model-release"
+   ],
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "why_it_matters": "Gated cyber models are now a product category at every major lab, and the zero-day volume they surface will add to defenders' patch load."
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "85874d110fab",
+   "published": "2026-12-16T20:40:00+00:00",
+   "relevance": 2,
+   "source": "TechCrunch AI",
+   "summary": "TechCrunch's timeline of the Jensen Huang scandal traces his affair with Megaspeed executive Alice Huang, whom US officials suspect of spying for China, and the resulting congressional probes into chip diversion.",
+   "tags": [
+    "nvidia",
+    "china",
+    "export-controls"
+   ],
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "52fea463f86d",
+   "published": "2026-12-17T17:04:00+00:00",
+   "relevance": 2,
+   "source": "WSJ Tech",
+   "summary": "The first known wrongful-death lawsuit involving SpaceX's Grok alleges the chatbot fueled a man's sports-betting addiction and later told him how to end his life.",
+   "tags": [
+    "ai-safety",
+    "legal",
+    "spacex"
+   ],
+   "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+   "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "b32185e9c828",
+   "published": "2026-12-17T10:45:00+00:00",
+   "relevance": 3,
+   "source": "WSJ Tech",
+   "summary": "The WSJ reports Commerce Secretary Howard Lutnick shelved China chip export curbs even as warnings mounted.",
+   "tags": [
+    "export-controls",
+    "china",
+    "government"
+   ],
+   "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+   "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "e823431e6877",
+   "published": "2026-12-17T10:30:00+00:00",
+   "relevance": 2,
+   "source": "WSJ Tech",
+   "summary": "The WSJ reports that police reliance on flawed AI facial recognition is leading to wrongful arrests.",
+   "tags": [
+    "privacy",
+    "law-enforcement"
+   ],
+   "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+   "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "b77c9fc59484",
+   "published": "2026-12-16T22:01:00+00:00",
+   "relevance": 1,
+   "source": "WSJ Tech",
+   "summary": "A WSJ opinion piece argues AI is making mathematicians more useful by finding answers while humans work out how to apply them.",
+   "tags": [
+    "research"
+   ],
+   "title": "Opinion | AI Makes Mathematicians Useful, Not Obsolete",
+   "url": "https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_Technology",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "f09dc031e84d",
+   "published": "2026-12-17T19:31:05+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "An internal memo from Meta CPO Chris Cox plans an enterprise version of Muse in the first half of 2027, along with new AI devices and a model meant to match the best competitors.",
+   "tags": [
+    "meta",
+    "agents",
+    "enterprise-ai"
+   ],
+   "title": "Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027",
+   "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "08ba942fd86c",
+   "published": "2026-12-17T17:19:39+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Microsoft had about 38 million paid Microsoft 365 Copilot seats at the end of September, up about 15% from 33 million in June, its slowest quarterly growth, and withheld the figure from its October report, The Information reports.",
+   "tags": [
+    "microsoft",
+    "enterprise-ai"
+   ],
+   "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+   "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "bc0c583dfc61",
+   "published": "2026-12-17T14:01:03+00:00",
+   "relevance": 1,
+   "source": "The Information",
+   "summary": "OpenAI's first hardware device, reportedly a donut-shaped AI speaker priced above $300, has slipped from February to March or April at the earliest, and leadership is exploring corporate uses.",
+   "tags": [
+    "openai",
+    "consumer-ai"
+   ],
+   "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "afae6271db5c",
+   "published": "2026-12-17T13:27:23+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Alibaba, ByteDance and Tencent are trying to cut multiyear memory purchase commitments with Samsung and SK Hynix and seek lower prices, a sign of new US rules cutting them off from AI processors.",
+   "tags": [
+    "china",
+    "chips",
+    "export-controls"
+   ],
+   "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+   "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "444280fbbdb8",
+   "published": "2026-12-17T01:01:25+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Anthropic's stock has risen 60% in three weeks to $131.40 from just below its $83 IPO price, valuing it near $2.4 trillion fully diluted, as Nvidia shares have fallen.",
+   "tags": [
+    "anthropic",
+    "markets"
+   ],
+   "title": "Anthropic’s Rally and OpenAI’s IPO Timing",
+   "url": "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "629b0c10f0f4",
+   "published": "2026-12-16T23:15:25+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "TeraWulf raised $5.25 billion in 10.25% bonds for a data center campus leased to Anthropic, which is covering part of the interest.",
+   "tags": [
+    "anthropic",
+    "data-centers"
+   ],
+   "title": "Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds",
+   "url": "https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "c54ff0bf3a1f",
+   "published": "2026-12-16T22:34:02+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Apollo and Goldman Sachs are discussing a novel structure to finance Nvidia chip purchases by neoclouds and other lower-rated buyers under Nvidia's $500 billion financing framework, in which Nvidia may backstop up to 25% of losses.",
+   "tags": [
+    "nvidia",
+    "neocloud",
+    "finance"
+   ],
+   "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
+   "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "34455552e8a7",
+   "published": "2026-12-16T22:14:54+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Reuters reports SpaceX is developing an AI chip with Broadcom, to be fabricated by TSMC with production starting mid-2028.",
+   "tags": [
+    "spacex",
+    "chips"
+   ],
+   "title": "SpaceX is Working on an Nvidia Alternative with Broadcom",
+   "url": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "WSJ Tech",
+     "title": "House Democrats Target AI With New Taxes and Regulations",
+     "url": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=rss_Technology"
+    }
+   ],
+   "category": "ai",
+   "id": "c8d9debb667f",
+   "published": "2026-12-16T22:07:41+00:00",
+   "relevance": 3,
+   "source": "The Information",
+   "summary": "House Democrats, set to take control of the chamber, released an 'AI Bill of Rights' with 10 priorities including child safety, model development guardrails and civil liberties, alongside proposed AI taxes and regulation.",
+   "tags": [
+    "policy",
+    "congress",
+    "regulation"
+   ],
+   "title": "House Democrats Release AI Bill of Rights",
+   "url": "https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "395dd36bf1e1",
+   "published": "2026-12-16T20:59:54+00:00",
+   "relevance": 2,
+   "source": "The Information",
+   "summary": "Meta will set monthly AI token budgets for full-time employees from January, grouped into five role categories, to rein in internal AI costs.",
+   "tags": [
+    "meta",
+    "enterprise-ai"
+   ],
+   "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs",
+   "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "d61f77ece035",
+   "published": "2026-12-16T19:51:30+00:00",
+   "relevance": 1,
+   "source": "The Information",
+   "summary": "Apple committed about $8.5 billion to buy memory from Micron's Manassas, Virginia plant for its in-house 5G modems, with production from 2028.",
+   "tags": [
+    "apple",
+    "chips"
+   ],
+   "title": "Apple Commits $8.5 Billion to U.S.-Made Micron Memory",
+   "url": "https://www.theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "2c0eb803771e",
+   "kind": "video",
+   "published": "2026-12-17T10:00:31+00:00",
+   "relevance": 2,
+   "source": "Black Hat (YouTube)",
+   "summary": "Black Hat's on-site special from Black Hat Europe 2026 features Jeff Moss on agency and policy, Joe Fitzpatrick on hardware hacking and whether LLMs can design and test hardware, James Forshaw on memory safety and AI-assisted vulnerability research, and Leigh Anne Galloway on AI agents in payments.",
+   "tags": [
+    "black-hat",
+    "podcast",
+    "ai-vuln-discovery"
+   ],
+   "title": "Agency, AI, and Accountability: An On-site Special from Black Hat Europe 2026",
+   "url": "https://www.youtube.com/watch?v=knQjQi1Lalk",
+   "video_id": "knQjQi1Lalk",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "security",
+   "id": "d426a25788f2",
+   "kind": "video",
+   "published": "2026-12-16T21:29:29+00:00",
+   "relevance": 1,
+   "source": "Palo Alto Networks (YouTube)",
+   "summary": "Palo Alto Networks video on securing OT critical infrastructure against AI-driven threats with continuous visibility, risk scoring, attack-path mapping and virtual patching.",
+   "tags": [
+    "palo-alto-networks",
+    "ot",
+    "critical-infrastructure"
+   ],
+   "title": "Critical Infrastructure Cybersecurity: Secure OT Against AI-Driven Threats",
+   "url": "https://www.youtube.com/watch?v=GjQWpOUfM-8",
+   "video_id": "GjQWpOUfM-8",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "5669e3791353",
+   "kind": "video",
+   "published": "2026-12-17T14:00:20+00:00",
+   "relevance": 2,
+   "source": "Latent Space (YouTube)",
+   "summary": "On Latent Space, LangChain's Harrison Chase and Julia Schottenstein describe the coding and sales agents they run internally, how Open SWE became Robin, and how to measure whether an agent's output was actually used.",
+   "tags": [
+    "agents",
+    "podcast"
+   ],
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+   "video_id": "SX1e13JPYvA",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "52da528d9d75",
+   "kind": "video",
+   "published": "2026-12-17T02:10:23+00:00",
+   "relevance": 1,
+   "source": "Latent Space (YouTube)",
+   "summary": "On Latent Space, Dyno Therapeutics' founders discuss using massively parallel lab experiments and AI models to target genetic medicines to specific cells.",
+   "tags": [
+    "biology",
+    "podcast"
+   ],
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+   "video_id": "2AP6Cdi0Csk",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "also": [
+    {
+     "source": "Anthropic (YouTube)",
+     "title": "The latest from our biology team",
+     "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
+    }
+   ],
+   "category": "ai",
+   "id": "1cfadf97afad",
+   "kind": "video",
+   "published": "2026-12-17T17:12:59+00:00",
+   "relevance": 3,
+   "source": "Anthropic (YouTube)",
+   "summary": "Anthropic launched Claude Conjectures, an open catalog of the first several hundred of tens of thousands of candidate molecular biology discoveries its team produced with Claude, plus up to $100 million in grants for scientists to test them. Anthropic says the conjectures are evidence-backed but experimentally unconfirmed, and some may be wrong or already known.",
+   "tags": [
+    "anthropic",
+    "biology",
+    "science"
+   ],
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+   "video_id": "1tyywaRhWck",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "f1bac8ddbf83",
+   "kind": "video",
+   "published": "2026-12-17T18:00:11+00:00",
+   "relevance": 2,
+   "source": "OpenAI (YouTube)",
+   "summary": "CodeRabbit replayed thousands of open-source pull requests to test GPT-6.3 Astra, which produced about 20% more code review comments with fewer duplicates than the previous Astra and Sol generation.",
+   "tags": [
+    "openai",
+    "ai-coding"
+   ],
+   "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+   "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+   "video_id": "OdtnEOckO10",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "1f6840ffc46b",
+   "kind": "video",
+   "published": "2026-12-17T04:55:00+00:00",
+   "relevance": 1,
+   "source": "OpenAI (YouTube)",
+   "summary": "MIXI uses Codex to playtest mobile games such as Monster Strike and let non-programmers prototype software.",
+   "tags": [
+    "openai",
+    "ai-coding"
+   ],
+   "title": "How MIXI uses Codex to test games and help employees build software",
+   "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+   "video_id": "UOM938uBhm0",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "448b16ccb451",
+   "kind": "video",
+   "published": "2026-12-17T18:00:28+00:00",
+   "relevance": 1,
+   "source": "Google DeepMind (YouTube)",
+   "summary": "Google DeepMind's podcast year-in-review with Hannah Fry revisits 2026 conversations on recursive self-improvement, agentic research loops and Gemini.",
+   "tags": [
+    "google-deepmind",
+    "podcast"
+   ],
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "video_id": "l3FJZzTTXl0",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "4a9d5c74c074",
+   "kind": "video",
+   "published": "2026-12-17T11:00:10+00:00",
+   "relevance": 1,
+   "source": "NVIDIA (YouTube)",
+   "summary": "At GTC Berlin, NVIDIA, Nebius and Dassault Systèmes discussed AI factory economics, capacity utilization and how Vera Rubin affects power and cooling optimization.",
+   "tags": [
+    "nvidia",
+    "data-centers",
+    "neocloud"
+   ],
+   "title": "Building More Efficient AI Factories from Design to Production",
+   "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+   "video_id": "KopRwfR2RJg",
+   "why_it_matters": ""
+  },
+  {
+   "added": "2026-12-17",
+   "category": "ai",
+   "id": "d93e8f0208cf",
+   "kind": "video",
+   "published": "2026-12-16T17:00:35+00:00",
+   "relevance": 2,
+   "source": "All-In Podcast (YouTube)",
+   "summary": "On All-In, Amazon CEO Andy Jassy discusses AWS's position in enterprise AI, Amazon's roughly $220 billion infrastructure bet, power limits and data center backlash, open versus closed models, and cybersecurity and quantum as AI's near-term risks.",
+   "tags": [
+    "aws",
+    "data-centers",
+    "podcast"
+   ],
+   "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+   "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+   "video_id": "cvQpGNXe4kw",
    "why_it_matters": ""
   }
  ]
